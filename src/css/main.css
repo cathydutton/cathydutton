@@ -26,3 +26,51 @@
   margin-left: auto;
   margin-right: auto;
 }
+
+.project-list__wrapper {
+  margin-top: 6rem;
+}
+
+.project-list__heading {
+  font-size: var(--text-3xl);
+  margin-bottom: 1rem;
+}
+
+.project-list {
+  list-style: none;
+}
+
+.project-list__item {
+  display: flex;
+  flex-direction: column;
+  padding: 3rem 0;
+  border-top: 1px solid rgba(230, 230, 230, 1);
+}
+
+.project-list__item:last-child {
+  border-bottom: 1px solid rgba(230, 230, 230, 1);
+}
+
+.project-list__title {
+  font-size: var(--text-2xl);
+}
+
+.project-list__title a {
+  color: rgb(41, 41, 41);
+  text-decoration: none;
+}
+
+.project-list__title a:hover {
+  text-decoration: underline;
+}
+
+.project-list__description {
+  margin-top: 1rem;
+  color: rgba(0, 0, 0, 0.8);
+}
+
+.project-list__read-more {
+  width: fit-content;
+  margin-top: 1rem;
+  text-decoration: underline;
+}
