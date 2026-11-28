@@ -1,0 +1,12 @@
+---
+layout: base.njk
+permalink: /portfolio/
+title: Portfolio
+description: Selected projects led or delivered by Cathy Dutton.
+---
+
+<section class="project-list__wrapper">
+  <h1 class="project-list__heading">Portfolio</h1>
+  {% set projectlist = collections.projects %}
+  {% include "projects-list.njk" %}
+</section>

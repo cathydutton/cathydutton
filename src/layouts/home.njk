@@ -36,3 +36,12 @@ layout: base
 </section>
 
 <a class="all-posts-link" href="{{ '/blog/' | url }}">View All Posts</a>
+
+<section class="project-list__wrapper">
+  <h2 class="project-list__heading">Selected Projects</h2>
+
+  {% set projectlist = collections.projects | selectattr("data.featured") %}
+  {% include "projects-list.njk" %}
+</section>
+
+<a class="all-posts-link" href="{{ '/portfolio/' | url }}">View Portfolio</a>
