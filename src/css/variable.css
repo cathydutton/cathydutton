@@ -5,4 +5,11 @@
   --color-80: rgba(41, 41, 41, .8);
   --color-30: rgba(41, 41, 41, .3);
   --color-10: rgba(41, 41, 41, .1);
+  --colour-black: hsl(0, 0%, 12%);
+  --colour-white: hsl(0, 0%, 100%);
+  --colour-grey: hsl(0, 0%, 76%);
+  --colour-grey-light: hsl(0, 0%, 95%);
+  --colour-pink: hsl(348, 100%, 76%);
+  --colour-pink-light: hsl(351, 100%, 84%);
 }
+
