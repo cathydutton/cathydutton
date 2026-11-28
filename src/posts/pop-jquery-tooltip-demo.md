@@ -5,3 +5,244 @@ permalink: posts/pop-jquery-tooltip-demo/index.html
 date: '2014-04-16'
 ---
 
+[Post link](https://cathydutton.co.uk/posts/pop-jquery-tooltip-demo/)
+
+[bridgy link](https://brid.gy/publish/twitter)
+
+Published on April 16th 2014 [Cathy Dutton](https://cathydutton.co.uk/)
+
+Pop is a simple to use, responsive jQuery tooltip with css animations. The jQuery is written below and includes a click function as well a hover to support desktop and touch screen devices.
+
+[View demo](https://codepen.io/cathydutton/pen/yctrI)
+
+```
+	
+$(document).ready(function () {
+
+  $(".button").mouseenter(function () {
+    $(this).prev("div").fadein("slow");
+  })
+
+  .click(function () {
+    $(this).prev("div").fadein("slow");
+  })
+
+  .mouseout(function () {
+    $(this).prev("div").fadeout("slow");
+  });
+
+  $(".tooltip").click(function () {    // tablet friendly
+    $(this).fadeout("slow");
+  });
+
+});
+```
+
+The HTML used in the example is also pasted below
+
+```
+<div class="wrapper">
+  <h1>pop</h1>
+  <h2>a simple jquery and css3 tooltip example</h2>
+  <p>hover over one of the 3 boxes below to view the tooltip.</p>
+  <div class="container">
+    <div class="inner-wrap">
+      <div class="tooltip">pop out text one</div>
+      <div class="button">one</div>
+    </div>
+    <div class="inner-wrap">
+      <div class="tooltip">pop out text two</div>
+      <div class="button">two</div>
+    </div>
+    <div class="inner-wrap">
+      <div class="tooltip">pop out text three</div>
+      <div class="button">three</div>
+    </div>
+  </div>
+</div>
+```
+
+A [Demo](https://cathydutton.co.uk/pop/) of the tooltip is available [here](https://cathydutton.co.uk/pop/) and can be downloaded from [GitHub](https://github.com/cathydutton/Pop) or viewed on [CodPen](http://codepen.io/cathydutton/pen/yctrI).
+
+The sass used in the example is written below…
+
+```
+	
+.wrapper {
+  overflow: hidden;
+  position: relative;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'roboto', sans-serif;
+  font-weight: 100;
+  font-size: 2.6em;
+  text-transform: uppercase;
+}
+
+.container {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  margin: 10px 0;
+}
+
+.inner-wrap {
+  overflow: hidden;
+  position: relative;
+  float: left;
+  width: 32%;
+  padding: 20px;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  *behavior: url(boxsizing.htc);
+  -webkit-transition: all 0.3s ease-in-out;
+  -moz-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  margin-right: 2%;
+}
+
+.inner-wrap:last-child {
+  margin-right: 0;
+}
+
+@media only screen and (max-width: 480px) {
+
+  .inner-wrap {
+    width: 98%;
+    margin: 1%;
+  }
+
+}
+
+.link {
+  float: left;
+  width: 49%;
+  padding: 20px;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  *behavior: url(boxsizing.htc);
+  -webkit-transition: all 0.3s ease-in-out;
+  -moz-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+  margin-right: 2%;
+}
+
+.link:last-child {
+  margin-right: 0;
+}
+
+@media only screen and (max-width: 480px) {
+
+  .link {
+    width: 98%;
+    margin: 1%;
+  }
+
+}
+
+body {
+  background: #82d2e5;
+  font-family: "helveticaneue-light", "helvetica neue light", "helvetica neue", helvetica, arial, "lucida grande", sans-serif;
+  text-align: center;
+  color: #fff;
+  height: 100%;
+  -webkit-transition: all 0.3s ease-in-out;
+  -moz-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+
+h2 {
+  font-family: 'roboto', sans-serif;
+  font-weight: 100;
+  text-transform: uppercase;
+  padding: 0;
+  margin: 0;
+}
+
+h2 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.inner-wrap {
+  position: relative;
+}
+
+.tooltip {
+  display: none;
+  position: absolute;
+  top: 0;
+  width: 90%;
+  background: #fff;
+  border: solid 1px #fff;
+  color: #82d2e5;
+  padding: 20px 10px;
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  border-radius: 5px;
+  -khtml-border-radius: 5px;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  *behavior: url(boxsizing.htc);
+}
+
+.tooltip:after {
+  content: '';
+  position: absolute;
+  border-style: solid;
+  border-width: 15px 15px 0;
+  border-color: #ffffff transparent;
+  display: block;
+  width: 0;
+  z-index: 1;
+  bottom: -15px;
+  left: 45%;
+}
+
+.button, .link {
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  border-radius: 5px;
+  -khtml-border-radius: 5px;
+  position: relative;
+  bottom: 0;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 1.2em;
+  margin-top: 100px;
+  padding: 20px 10px;
+}
+
+.button:hover, .link:hover {
+  -moz-transition: all 1s ease-in;
+  -moz-transition: all 0.3s ease-in-out;
+  -webkit-transition: all 0.3s ease-in-out;
+  background: #82d2e5;
+  border: solid 1px #fff;
+  color: #fff;
+}
+
+.button {
+  background: #82d2e5;
+  color: #fff;
+  border: solid 1px #fff;
+}
+
+.link {
+  background: #fff;
+  color: #ffa600;
+  border: solid 1px #ffa600;
+}
+```
+
+[Share on Bluesky](https://bsky.app/intent/compose?text=Pop jQuery tooltip demo+https://cathydutton.co.uk/posts/pop-jquery-tooltip-demo/)
+
+[Share on Twitter](https://twitter.com/intent/tweet?text=Pop jQuery tooltip demo&url=https://cathydutton.co.uk/posts/pop-jquery-tooltip-demo/)

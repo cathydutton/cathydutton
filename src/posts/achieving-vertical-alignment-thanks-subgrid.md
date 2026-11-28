@@ -5,3 +5,22 @@ permalink: posts/Achieving-Vertical-Alignment-(Thanks-Subgrid!)/index.html
 date: '2020-09-30'
 ---
 
+[Post link](https://css-tricks.com/achieving-vertical-alignment-thanks-subgrid/)
+
+[bridgy link](https://brid.gy/publish/twitter)
+
+Published on September 30th 2020 [Cathy Dutton](https://cathydutton.co.uk/)
+
+Read on [CSS tricks](https://css-tricks.com/achieving-vertical-alignment-thanks-subgrid/)
+
+[Share on Bluesky](https://bsky.app/intent/compose?text=Achieving Vertical Alignment (Thanks, Subgrid!)+https://css-tricks.com/achieving-vertical-alignment-thanks-subgrid/)
+
+[Share on Twitter](https://twitter.com/intent/tweet?text=Achieving Vertical Alignment (Thanks, Subgrid!)&url=https://css-tricks.com/achieving-vertical-alignment-thanks-subgrid/)
+
+### Webmentions
+
+[Bridgy Fed](https://fed.brid.gy/)
+
+These are [webmentions](https://indieweb.org/Webmention) via the [IndieWeb](https://indieweb.org/) and [webmention.io](https://webmention.io/).
+
+No mentions yet.
