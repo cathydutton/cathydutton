@@ -63,6 +63,7 @@ module.exports = function (eleventyConfig) {
     );
   });
 
+ 
   eleventyConfig.addFilter('htmlDateString', (dateObj) => {
     return DateTime.fromJSDate(dateObj, { zone: 'utc' }).toFormat('yyyy-LL-dd');
   });
@@ -70,6 +71,22 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter('dateToIso', (dateString) => {
     return new Date(dateString).toISOString()
   });
+
+  // eleventyConfig.addFilter('timestamp', (dateObj) => {
+  // return Math.floor(new Date(dateObj).getTime() / 1000);
+  // });
+
+// eleventyConfig.addFilter('timestamp', (dateObj) => {
+//   if (!dateObj) return '';
+
+//   const timestamp = dateObj instanceof Date
+//     ? dateObj.getTime()
+//     : DateTime.fromISO(String(dateObj), { zone: 'utc' }).toMillis();
+
+//   return Number.isFinite(timestamp)
+//     ? Math.floor(timestamp / 1000)
+//     : '';
+// });
 
   eleventyConfig.addFilter('head', (array, n) => {
     if (n < 0) {

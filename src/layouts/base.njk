@@ -1,5 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--
+
+      #########:: #########:: ##.... ##:::: ##.... ##:. ####::::
+      ##.....:::: ##.... ##:. ##.... ##:.:: ##.... ##:.  ##:::::
+      ##.....:::: ##:::: ##:: ##:::: ##:::: ##.... ##:.  ##:::::
+      #########:: #########:: #########:::: #########::  ##:::::
+      ::.... ##:: ##.... ##:: :::::: ##:::: ##.... ##::  ##:::::
+      :::::: ##:: ##.... ##:: :::::: ##:::: ##.... ##::  ##:::::
+      #########:: ##.... ##:: :::::: ##:::: ##.... ##:: ####::::
+
+      Email: info@cathydutton.co.uk
+      LinkedIn: https://www.linkedin.com/in/cathy-dutton-32250328
+      Bluesky: @cathydutton.co.uk
+      website: cathydutton.co.uk
+      
+  -->
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -114,7 +130,8 @@
                 </li>
               {% endfor %}
             {% endif %}
-
+          </ul>
+          <ul>
             {% if site.footerLinks %}
 
               {% for item in site.footerLinks %}
@@ -133,18 +150,17 @@
 
           {% if site.showFooterAttribution %}
             <p class="footer__attribution">
-          Created by
-      <a href="https://twitter.com/yinkakun" target="_blank" rel="noopener">Yinka,</a>
-       Powered by <a href="https://www.11ty.dev" target="_blank" rel="noopener">11ty,</a>
-        Checkout <a href="https://github.com/yinkakun/eleventy-duo" target="_blank" rel="noopener noreferrer">project's github repo </a>
+  Proudly powered by <a href="//11ty.io" title="Powered by Eleventy" class="anchor" rel="noopener">Eleventy</a>. Hosted on <a href="https://www.netlify.com/" class="anchor"  title="Hosted on Netlify" rel="noopener">Netlify</a>, last updated  {{ page.date | readableDate }}- <a href="https://github.com/cathydutton/cathydutton.co.uk" rel="noopener" class="anchor" title="view source code on github">view on github</a>.    
             </p>
           {% endif %}
-
+          <div id="wcb" class="carbonbadge wcb-d"></div>
         </div>
       </div>
 
     </footer>
 
     {% bundledjs %}
+      <script src="https://unpkg.com/website-carbon-badges@1.1.1/b.min.js" defer></script>
+
   </body>
 </html>

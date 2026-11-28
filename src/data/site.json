@@ -1,43 +1,88 @@
 {
-  "name": "Eleventy Duo",
-  "description": "Eleventy Duo is a minimal and beautiful Eleventy theme for personal blogs.",
-  "url": "https://eleventyduo.netlify.app",
+  "name": "Cathy Dutton",
+  "description": "Blog and portfolio of Cathy Dutton a Servce design, digital delivery and transformation specialist",
+  "url": "https://cathydutton.co.uk",
   "author": {
-    "name": "Author Name",
-    "email": "author@site.com",
-    "twitterHandle": "author_handle"
+    "name": "Cathy Dutton",
+    "email": "info@cathydutton.co.uk",
+    "twitterHandle": "cathy_dutton"
   },
   "defaultSocialImage": "/images/default-social-image.png",
   "headerLinks": [
     {
-      "text": "Blog",
-      "url": "/blog",
+      "text": "Home",
+      "url": "/",
       "external": false
     },
     {
       "text": "About",
       "url": "/about",
       "external": false
+    },
+     {
+      "text": "Blog",
+      "url": "/blog",
+      "external": false
+    },
+     {
+      "text": "Portfolio",
+      "url": "/portfolio",
+      "external": false
+    },
+      {
+      "text": "RSS",
+      "url": "/feed.xml",
+      "external": true
     }
   ],
   "socialLinks": [
     {
-      "text": "Instagram",
-      "url": "https://instagram.com/",
+      "text": "Bluesky",
+      "url": "https://bsky.app/",
       "external": true
     },
     {
       "text": "GitHub",
-      "url": "https://github.com/yinkakun/eleventy-duo",
+      "url": "https://github.com/cathydutton",
       "external": true
     },
     {
       "text": "Twitter",
-      "url": "https://twitter.com/",
+      "url": "https://x.com/cathy_dutton",
+      "external": true
+    },
+    {
+      "text": "LinkedIn",
+      "url": "https://www.linkedin.com/in/cathy-dutton-32250328",
+      "external": true
+    },
+  {
+      "text": "Codepen",
+      "url": "https://codepen.io/cathydutton/pens/popular/",
       "external": true
     }
   ],
   "footerLinks": [
+     {
+      "text": "Home",
+      "url": "/",
+      "external": false
+    },
+    {
+      "text": "About",
+      "url": "/about",
+      "external": false
+    },
+     {
+      "text": "Blog",
+      "url": "/blog",
+      "external": false
+    },
+     {
+      "text": "Portfolio",
+      "url": "/portfolio",
+      "external": false
+    },
     {
       "text": "RSS",
       "url": "/feed.xml",
