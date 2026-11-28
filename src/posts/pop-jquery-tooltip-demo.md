@@ -3,6 +3,7 @@ title: "Pop jQuery tooltip demo"
 description: "How to build a jQuery tooltip."
 permalink: posts/pop-jquery-tooltip-demo/index.html
 date: '2014-04-16'
+tags: jQuery,Front End Development
 ---
 
 [Post link](https://cathydutton.co.uk/posts/pop-jquery-tooltip-demo/)

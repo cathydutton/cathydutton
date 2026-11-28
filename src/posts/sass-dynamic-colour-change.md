@@ -3,6 +3,7 @@ title: "Sass dynamic colour change"
 description: "Dynamicaly generate background colours using Sass."
 permalink: posts/sass-dynamic-colour-change/index.html
 date: '2014-05-15'
+tags: SASS,CSS,Front End Development
 ---
 
 [Post link](https://cathydutton.co.uk/posts/sass-dynamic-colour-change/)

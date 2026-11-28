@@ -3,6 +3,7 @@ title: "Designing Forms - Minimum viable design"
 description: "How can we re-design legacy forms quickly and cheaply? What is the minimum amount of design needed and how will we make sure standards are maintained?"
 permalink: posts/minimum-viable-form-design/index.html
 date: '2021-05-04'
+tags: Form Design,Design
 ---
 
 Friday the 30th April was the 3rd cross Government meet-up on forms and the second one I've spoken at. My talk this time was called 'Minimum viable design' and was mostly a list of questions I think we need to answer before we start re-designing legacy forms in bulk.

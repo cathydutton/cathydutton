@@ -3,6 +3,7 @@ title: "The portal trap"
 description: "No one likes portals, one-stop shops, single front doors or gateways, so why are they the go-to solution for so many large organisations?"
 permalink: posts/the-portal-trap/index.html
 date: '2026-07-10'
+tags: Service Design,Digital,Transformation
 ---
 
 Around 2016 I came across a line from a blog post by Carrie Bishop that's stuck with me ever since:

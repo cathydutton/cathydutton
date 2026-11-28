@@ -3,6 +3,7 @@ title: "Stepping away from Sass"
 description: "My latest site redesign and why I left out Sass and media queries in favour of native CSS grid, calc, viewport units and custom properties."
 permalink: posts/why-i-stopped-using-sass/index.html
 date: '2019-01-01'
+tags: SASS,CSS,Front End Development
 ---
 
 I try to rebuild or redesign my website at least once every year, it's a great way to keep up to date with HTML and CSS advances as well as workflows and site generators. I launched the latest version last month moving from Jekyll and Github pages to Eleventy and Netlify.

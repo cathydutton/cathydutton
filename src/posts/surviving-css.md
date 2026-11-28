@@ -3,6 +3,7 @@ title: "Surviving CSS"
 description: "A few simple techniques to keep your CSS in check."
 permalink: posts/surviving-css/index.html
 date: '2015-04-15'
+tags: CSS,Front End Development
 ---
 
 [Post link](https://cathydutton.co.uk/posts/surviving-css/)

@@ -3,6 +3,8 @@ title: "Blurred lines and job titles"
 description: "Job titles seem to come and go, what remains constant is the blurred lines of responsibility. Where does one job end and another begin?"
 permalink: posts/blurred-lines-and-job-titles/index.html
 date: '2019-04-05'
+tags: Design,Service Design
+
 ---
 
 [The great divide](https://css-tricks.com/the-great-divide/) and [Should designers code?](https://www.thoughtworks.com/insights/blog/should-designers-code) two ongoing debates that seem to split the design and front end developer communities straight down the middle.

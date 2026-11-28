@@ -3,6 +3,7 @@ title: "Designing for better delivery - How rethinking our contracts can support
 description: "How we restructured our contracts to support more flexible, collaborative delivery. Enabling us to focus on the service as a whole."
 permalink: posts/designing-for-better-delivery:-how-rethinking-our-contracts-can-support-service-delivery/index.html
 date: '2025-06-20'
+tags: Service Design,Digital,Transformation
 ---
 
 When I moved out of a hands-on design role, I started thinking more about how design could influence or create the conditions for good service delivery to happen. After speaking with other UCD professionals in leadership and delivery roles, two big themes emerged:
