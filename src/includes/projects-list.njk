@@ -8,22 +8,13 @@
               {{ post.data.title }}
             </a>
           </h2>
-          <div class="">
+          <div>
             <img src="{{ post.data.cover or post.data.image }}" alt="Cover image for {{ post.data.title }}">
           </div>
           <p class="card__date">
             <span class="visually-hidden">Project date</span>
             {{ post.data.period }}
           </p>
-            {# {% if post.data.projectTags %}
-              <p class="card__tags">Tagged in:
-                {% for projectTag in post.data.projectTags %}
-                  <a href="/projects/tags/{{ projectTag | lower | replace(" ", "-") }}" class="anchor">{{ projectTag }}</a>
-                  {% if not loop.last %},
-                  {% endif %}
-                {% endfor %}
-              </p>
-            {% endif %} #}
         </div>
       </article>
     {%- endfor -%}
