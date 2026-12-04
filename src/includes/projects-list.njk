@@ -13,7 +13,9 @@
           </div>
           <p class="card__date">
             <span class="visually-hidden">Project date</span>
-            {{ post.data.period }}
+            <time datetime="{{ post.date | htmlDateString }}">
+              {{ post.date | readableDate }}
+            </time>
           </p>
         </div>
       </article>
