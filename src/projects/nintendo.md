@@ -2,6 +2,7 @@
 title: "Nintendo"
 description: "Nintendo front end development work -"
 date: 2017-12-31
+startYear: 2015
 cover: "/images/portfolio/nintendo-cover.jpg"
 featured: false
 ---

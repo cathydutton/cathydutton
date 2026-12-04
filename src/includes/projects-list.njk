@@ -13,9 +13,13 @@
           </div>
           <p class="card__date">
             <span class="visually-hidden">Project date</span>
-            <time datetime="{{ post.date | htmlDateString }}">
-              {{ post.date | readableDate }}
-            </time>
+            {% if post.data.startYear %}
+              <time datetime="{{ post.data.startYear }}">{{ post.data.startYear }}</time>
+              -
+              <time datetime="{{ post.date | htmlDateString }}">{{ post.date | year }}</time>
+            {% else %}
+              <time datetime="{{ post.date | htmlDateString }}">{{ post.date | year }}</time>
+            {% endif %}
           </p>
         </div>
       </article>
