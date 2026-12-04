@@ -6,12 +6,6 @@ date: '2018-04-02'
 tags: CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/css-custom-properties-and-accesability/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on April 2nd 2018 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Giving users the ability to control the way they see content improves the accessibility and usability of a site. This is traditionally achieved with a [user stylesheet](https://en.wikibooks.org/wiki/Cascading_Style_Sheets/User_Style_Sheets "User stylesheet information") (although this is no longer supported in Chrome without the use of additional plugins).
 
 In site features that allow a user to change the way content is displayed are nothing new, but with CSS custom properties are much easier to implement.
@@ -334,6 +328,3 @@ When each button is clicked the current value of --font-size is taken and either
 
 See the Pen [Custom property text size](https://codepen.io/cathydutton/pen/YedMRP/) by Cathy Dutton ([@cathydutton](https://codepen.io/cathydutton)) on [CodePen](https://codepen.io).
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=CSS custom properties and accessibility+https://cathydutton.co.uk/posts/css-custom-properties-and-accesability/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=CSS custom properties and accessibility&url=https://cathydutton.co.uk/posts/css-custom-properties-and-accesability/)

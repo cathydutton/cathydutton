@@ -6,12 +6,6 @@ date: '2024-03-18'
 tags: Leadership
 ---
 
-[Post link](https://cathydutton.co.uk/posts/management-and-leadership-in-practice/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on March 18th 2024 [Cathy Dutton](https://cathydutton.co.uk/)
-
 ## Essay question
 
 Write a 4000 word portfolio on the following topic...
@@ -270,6 +264,3 @@ Yukl, G., & Lepsinger, R. (2006). Leading change: Adapting and innovating in an 
 
 Yukl, G., & Mahsud, R. (2010). Why flexible and adaptive leadership is essential. American Psychologist, 65(4), 301–317. https://doi.org/10.1037/a0019835
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Management and Leadership in Practice+https://cathydutton.co.uk/posts/management-and-leadership-in-practice/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Management and Leadership in Practice&url=https://cathydutton.co.uk/posts/management-and-leadership-in-practice/)

@@ -6,12 +6,6 @@ date: '2014-03-25'
 tags: SASS,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/structuring-your-sass/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on March 25th 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 When setting up a new web project getting things right from the beginning is hugely important. Using Sass, style sheets can now be split into more manageable chunks without adding extra http requests. The Bear boilerplate (created following [this](https://cathydutton.co.uk/css/the-dreaded-front-end-framework) earlier post) splits CSS into the following 5 sections…
 
 * Vendor
@@ -85,6 +79,3 @@ The site structure can also be expanded for larger or more complex projects, eac
 
 The full set of files can be viewed or downloaded from [GitHub](https://github.com/cathydutton/bear).
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Structuring your Sass+https://cathydutton.co.uk/posts/structuring-your-sass/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Structuring your Sass&url=https://cathydutton.co.uk/posts/structuring-your-sass/)

@@ -6,12 +6,6 @@ date: '2014-02-22'
 tags: SASS,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/the-dreaded-front-end-framework/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on February 22nd 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 As a Front End Developer I am reluctant to use a framework on any of my web projects. I have spent a lot of time looking at the various options including things like Bootstrap and Foundation.
 
 I guess one reason for this is that I’m protective of my code and my projects, I want to write the code myself and ensure it’s as compact and as scalable as possible.
@@ -44,6 +38,3 @@ The two examples above give complete creative control the user, allowing them to
 
 The best solution however would be to create a file structure and way of working that suits you. Creating your own workflow and boilerplate allows you to go into much more detail and to tailor each mixin or placeholder to the exact needs of your project.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=The dreaded front end framework+https://cathydutton.co.uk/posts/the-dreaded-front-end-framework/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=The dreaded front end framework&url=https://cathydutton.co.uk/posts/the-dreaded-front-end-framework/)

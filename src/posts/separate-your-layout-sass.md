@@ -6,12 +6,6 @@ date: '2014-06-10'
 tags: SASS,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/separate-your-layout-sass/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on June 10th 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 One of the greatest things about Sass is the ability it provides to separate large files in to more manageable chunks of code. When working on large or complex sites and future proofing code this becomes even more significant.
 
 Without adding any additional requests to the web site’s head or effecting site speed and load times, css can be split out in to easy to manage folders and files. Developers should never again be faced with an endless css file packed with all the theming, styles, colours, typography, structure and media queries of an entire website.
@@ -88,6 +82,3 @@ The separate Sass files can be compiled using a base style.scss file. Below is a
     @import &amp;#039;category-page/_responsive.scss&amp;#039;;
 ```
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Separate Your Layout and skin Sass files+https://cathydutton.co.uk/posts/separate-your-layout-sass/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Separate Your Layout and skin Sass files&url=https://cathydutton.co.uk/posts/separate-your-layout-sass/)

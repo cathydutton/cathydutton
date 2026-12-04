@@ -6,12 +6,6 @@ date: '2015-04-15'
 tags: CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/surviving-css/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on April 15th 2015 [Cathy Dutton](https://cathydutton.co.uk/)
-
 The ultimate goal of any CSS is to style the intended element with selectors that do not introduce side effects to the rest of the code base. Seemingly a simple request, but on large projects that lack structure or guidelines this task can lead to some pretty ugly usage of CSS.
 
 > …the single hardest problem in CSS: Getting your rules to match the elements you want, without them accidentally matching the elements you don’t.”
@@ -333,6 +327,3 @@ This technique will create problems at the breakpoint as the content blocks stac
 
 CSS3 selectors like X > Y, X ~ Y, X:nth-of-type(n) also rely on markup positioning and introduce unnecessary risk.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Surviving CSS+https://cathydutton.co.uk/posts/surviving-css/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Surviving CSS&url=https://cathydutton.co.uk/posts/surviving-css/)

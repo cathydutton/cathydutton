@@ -6,12 +6,6 @@ date: '2017-03-05'
 tags: Service Design,Digital,Transformation
 ---
 
-[Post link](https://cathydutton.co.uk/posts/have-no-fear/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on March 5th 2017 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Designing new products or services can be a daunting or even intimidating process at times. How do you create an experience that works well for everybody? How do you design for edge and stress cases you don't yet know exist? What if people don't like, or worse cant use the service?
 
 There are many fears that need to be overcome in order to create a successful user experience including...
@@ -58,6 +52,3 @@ You can test anything from paper prototypes to rough wireframes or post-it note 
 
 To create a usable service we should first plan to fail. Every failure or piece of negative feedback should be used as stepping stone to creating a more inclusive design. Although will never achieve perfection we can get closer to it through a series of failed attempts.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Have no fear+https://cathydutton.co.uk/posts/have-no-fear/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Have no fear&url=https://cathydutton.co.uk/posts/have-no-fear/)

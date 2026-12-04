@@ -6,12 +6,6 @@ date: '2019-07-08'
 tags: Design, Leadership
 ---
 
-[Post link](https://cathydutton.co.uk/posts/starting-small/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on July 8th 2019 [Cathy Dutton](https://cathydutton.co.uk/)
-
 How do you build a community with small numbers of people in different roles with various work patterns?
 
 At our Warrington digital hub there are currently 3 Interaction Designers, 4 User Researchers and one Content Designer. And until recently there was no local Community of Practice (COP) in any of these areas.
@@ -86,6 +80,3 @@ Right now we are finding common goals and areas of interest to look into. But as
 
 When this happens we plan to use the findings of other larger COP and move towards a more objective-based approach. We also plan to trial a weekly meet up and experiment with assigning community roles.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Starting small+https://cathydutton.co.uk/posts/starting-small/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Starting small&url=https://cathydutton.co.uk/posts/starting-small/)

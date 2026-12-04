@@ -6,12 +6,6 @@ date: '2026-05-29'
 tags: Service Design,Digital,Transformation
 ---
 
-[Post link](https://cathydutton.co.uk/posts/delivering-and-improving-public-services-under-pressure)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on May 29th 2026 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Like many organisations, we rely on legacy platforms and processes that are expensive to run, difficult to adapt, and slow to change. In line with the modern blueprint for Government, we are moving away from piecemeal fixes towards a more structured, cost effective approach to transformation that delivers lasting improvement.
 
 ## Where we started
@@ -229,6 +223,3 @@ With the variation work we want to bring policy, and delivery work closer togeth
 
 Most of all, we need to move away from polishing what exists and making short term fixes that further fragment the service. We want to run the live service as efficiently as possible, while making sure all new work improves the service as a whole. To achieve that we need to start solving problems and stop managing the complexity.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Delivering and improving public services under pressure+https://cathydutton.co.uk/posts/delivering-and-improving-public-services-under-pressure)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Delivering and improving public services under pressure&url=https://cathydutton.co.uk/posts/delivering-and-improving-public-services-under-pressure)

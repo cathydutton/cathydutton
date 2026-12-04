@@ -6,12 +6,6 @@ date: '2018-09-05'
 tags: Form Design,Design
 ---
 
-[Post link](https://cathydutton.co.uk/posts/designing-digital-forms/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on September 5th 2018 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Every day more and more users interact with businesses and organisations online, to register for a service, book an appointment, apply for a licence or to submit information. Often these digital services are direct replacements for legacy paper based services.
 
 This digital transformation provides organisations with the perfect opportunity to redesign these legacy forms making it quicker and simpler for users to achieve their goal. However, as well as opportunity, creating a digital experience can also introduce new problems, after all paper forms do have some advantages over their digital replacements.
@@ -143,6 +137,3 @@ As previously discussed if you get a digital interaction wrong it can make a ser
 
 The way questions are asked, the flow of a conversations, the information present to guide users are essential components in making digital forms work.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Designing digital forms+https://cathydutton.co.uk/posts/designing-digital-forms/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Designing digital forms&url=https://cathydutton.co.uk/posts/designing-digital-forms/)

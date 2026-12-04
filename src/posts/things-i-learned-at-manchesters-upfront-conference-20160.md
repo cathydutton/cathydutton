@@ -6,12 +6,6 @@ date: '2016-06-03'
 tags: Design,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/things-i-learned-at-manchesters-upfront-conference-20160/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on June 3rd 2016 [Cathy Dutton](https://cathydutton.co.uk/)
-
 On Friday the 27th of May I attended the front end developers conference UpFront in Manchester. There were 7 speakers along with 3 flash talks on a range of subjects including Accessibility, Design patterns, legacy JavaScript and component systems.
 
 Below are just a few of the key points I took away from these talks...
@@ -133,6 +127,3 @@ Although heavily focused on Javascript the concepts discussed could also be appl
 
 PostCSS can also be used to introduce modern CSS practices, without a full code rewrite. A key feature of PostCSS is its ability to be seamlessly integrated into existing projects. Working in this way opens up the possibility to introduce modern CSS practices such as Variables, Mixins, Functions and Element Queries without investing time in a full CSS re-write. By adding in these features the code base will become easier to work with and maintain moving forwards.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=UpFront conference 2016+https://cathydutton.co.uk/posts/things-i-learned-at-manchesters-upfront-conference-20160/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=UpFront conference 2016&url=https://cathydutton.co.uk/posts/things-i-learned-at-manchesters-upfront-conference-20160/)

@@ -6,12 +6,6 @@ date: '2025-03-03'
 tags: Gov Design,Service Design,Design
 ---
 
-[Post link](https://cathydutton.co.uk/posts/mission-driven-government/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on March 3rd 2025 [Cathy Dutton](https://cathydutton.co.uk/)
-
 With the shift towards mission-driven initiatives, we have a huge opportunity to rethink how we approach service delivery across the public sector. As long as I’ve been a Civil Servant, the idea of delivering "whole services" has been a regular topic of conversation but moving things from theory or discussions to reality has been slow. Why? Because services or user journeys, defined as they are experienced by users, cut across multiple teams, directorates, and even departments. These cross cutting services simply do not fit into the internal or policy focused teams and structures we work in.
 
 Mission-centred Government aims to fix this by uniting people around shared problem spaces to achieve better outcomes for service users. It relies on multidisciplinary teams and the breaking down of silos. These teams must operate at different levels within the organisation, requiring increasing autonomy and trust as they scale. To build that trust, we need to start small, embed standards and ways of working through delivery and expand outward and upward.
@@ -98,6 +92,3 @@ To succeed, we need a new mindset: one that prioritises collaboration over silos
 
 The longer term goal should be to design organisations around the services they provide, enabling true service owner roles to exist at every service level. A big enabler to this is creating more design roles inside policy and operational divisions. This is already starting to happen with conversations across Government about what a future SCS level design role should look like and the responsibilities and autonomy that role should hold. There are also large departments designing operational roles centred around how we surface user journeys and use them to help us deliver better services.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Mission driven Government+https://cathydutton.co.uk/posts/mission-driven-government/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Mission driven Government&url=https://cathydutton.co.uk/posts/mission-driven-government/)

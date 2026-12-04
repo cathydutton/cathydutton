@@ -6,12 +6,6 @@ date: '2015-01-09'
 tags: HTML,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/optimise-your-css-with-your-markup/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on January 9th 2015 [Cathy Dutton](https://cathydutton.co.uk/)
-
 This post looks at the role HTML can play in producing more optimised CSS. When discussing issues with CSS bloat, specificity and selector limits, focus is often drawn to the misuse of Sass. It’s true that refactoring your Sass can go a long way however paying attention to your website markup can be just as effective.
 
 Going back to basics and creating meaningful class names could dramatically improve your website performance. Naming classes effectively can aid modular CSS coding and will therefore reduce CSS bloat and help control the number of selectors used (Necessary for large sites due to the IE selector limit).
@@ -247,6 +241,3 @@ Using a Base Class and a Modifier Class in your markup is a much cleaner way to 
 
 In this example styles from the base class are re-used without creating long selectors. Styles can also be easily adapted using the modifier class without the need to use !important or to add specificity with a parent selector.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Optimise your CSS by taking better care of your HTML+https://cathydutton.co.uk/posts/optimise-your-css-with-your-markup/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Optimise your CSS by taking better care of your HTML&url=https://cathydutton.co.uk/posts/optimise-your-css-with-your-markup/)

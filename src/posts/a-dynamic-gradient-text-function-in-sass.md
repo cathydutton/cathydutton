@@ -6,12 +6,6 @@ date: '2015-03-27'
 tags: SASS,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/a-dynamic-gradient-text-function-in-sass/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on March 27th 2015 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Article originally posted on [Sitepoint](http://www.sitepoint.com/dynamic-gradient-text-function-sass/).
 
 An example of the code used can be found on [Codepen](http://codepen.io/cathydutton/pen/vEeORQ).
@@ -232,6 +226,3 @@ p {
 }
 ```
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=A Dynamic Gradient Text Function in Sass+https://cathydutton.co.uk/posts/a-dynamic-gradient-text-function-in-sass/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=A Dynamic Gradient Text Function in Sass&url=https://cathydutton.co.uk/posts/a-dynamic-gradient-text-function-in-sass/)

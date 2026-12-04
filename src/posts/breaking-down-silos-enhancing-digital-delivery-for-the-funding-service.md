@@ -6,12 +6,6 @@ date: '2025-03-27'
 tags: Service Design,Digital,Transformation
 ---
 
-[Post link](https://cathydutton.co.uk/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on March 27th 2025 [Cathy Dutton](https://cathydutton.co.uk/)
-
 The post on [Mission-Driven Government](https://www.cathydutton.co.uk/posts/mission-driven-government/) highlights the growing momentum and opportunity to rethink service delivery in government. It also highlights the need to be pragmatic and start with the things we can control; this post explores how we are putting that into action.
 
 This year, the ESFA’s Funding Service will distribute over £76 billion to 25,000 providers across the education and skills sector. When I joined the service to lead the digital teams just over 12 months ago, I was asked this question by CDDO…
@@ -111,6 +105,3 @@ Our primary mission is the seamless delivery of the annual funding cycle, a crit
 
 Everything discussed in this post is about the digital teams and how we are evolving, but there is so much more to delivery then the digital side of things. Outside of digital our funding policy implementation (FPI) team are working up front with Policy to streamline the delivery of grants. We also have a collaborative project with FPI to explore how we can design grants that are simpler to operationalise or more consistent allowing us to utilise reusable service patterns.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Breaking Down Silos - Enhancing Digital Delivery for ESFA's Funding Service+https://cathydutton.co.uk/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Breaking Down Silos - Enhancing Digital Delivery for ESFA's Funding Service&url=https://cathydutton.co.uk/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/)

@@ -6,12 +6,6 @@ date: '2016-02-23'
 tags: PostCSS,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/10-reasons-to-start-using-postcss-today/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on February 23rd 2016 [Cathy Dutton](https://cathydutton.co.uk/)
-
 PostCSS makes it possible to transform or extend syntaxes and features of CSS. Nothing groundbreaking there then, but unlike existing pre-processors PostCSS aims to improve the usability of CSS by solving long standing issues with CSS at scale such as global scope and inheritance.
 
 PostCSS is not an all or nothing tool, plugins can be added to what is an otherwise clean slate allowing developers to take much greater control over the features used and the resulting CSS.
@@ -128,6 +122,3 @@ In summery PostCSS is more performant, less risky and easier to develop, customi
 * [Breaking up with Sass](https://benfrain.com/breaking-up-with-sass-postcss/)
 * [PostCSS CLI](https://www.npmjs.com/package/postcss-cli)
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=7 reasons to start using PostCSS today+https://cathydutton.co.uk/posts/10-reasons-to-start-using-postcss-today/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=7 reasons to start using PostCSS today&url=https://cathydutton.co.uk/posts/10-reasons-to-start-using-postcss-today/)

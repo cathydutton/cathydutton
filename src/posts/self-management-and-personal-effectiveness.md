@@ -6,12 +6,6 @@ date: '2024-02-20'
 tags: Leadership
 ---
 
-[Post link](https://cathydutton.co.uk/posts/self-management-and-personal-effectiveness/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on February 20th 2024 [Cathy Dutton](https://cathydutton.co.uk/)
-
 ## Essay question
 
 Write a 2000 word essay on the following topic...
@@ -178,6 +172,3 @@ Van Buuren, A., Lewis, J., Peters, B., & Voorberg, W. (2019). Improving public p
 
 Wang, H., Feng, J., Zhang, H., & Li, X. (2020). The effect of digital transformation strategy on performance: The moderating role of cognitive conflict. International Journal of Conflict Management, 31(3), 441-462. https://doi.org/10.1108/IJCMA-09-2019-0166
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Self-Management and Personal Effectiveness+https://cathydutton.co.uk/posts/self-management-and-personal-effectiveness/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Self-Management and Personal Effectiveness&url=https://cathydutton.co.uk/posts/self-management-and-personal-effectiveness/)

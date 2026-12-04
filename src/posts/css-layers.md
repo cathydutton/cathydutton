@@ -5,13 +5,6 @@ permalink: posts/css-layers/index.html
 date: '2015-06-12'
 tags: SASS,CSS,Front End Development
 ---
-
-Post link
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on June 12th 2015 [Cathy Dutton](https://cathydutton.co.uk/)
-
 A follow up to Surviving CSS, using Naming Conventions and CSS Methodologies to separate CSS into meaningful layers, aiding scalability, performance and organisation.
 
 Many of the CSS issues discussed in my previous post can be easily avoided with the use of an appropriate CSS strategy. In this article I will look at the benefits to be gained from using a Methodology and/or a Naming Convention.
@@ -237,6 +230,3 @@ Just because you decide to implement one of the above strategies you are not tie
 
 You can also create your own Methodology or Naming Convention, allowing for a tailored solution that perfectly fits the requirements of your project. One disadvantage to bespoke solutions however is the lack of community support and documentation.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=CSS Layers+)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=CSS Layers&url=)

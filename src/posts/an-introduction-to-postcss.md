@@ -7,12 +7,6 @@ tags: PostCSS,CSS,Front End Development
 
 ---
 
-[Post link](https://cathydutton.co.uk/posts/an-introduction-to-postcss/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on March 26th 2016 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Before diving straight into PostCSS it is first necessary to look at CSS processing in general. Processors like Less, Sass and Stylus allow you to start re-using CSS properties and patterns, keeping stylesheets DRY and easier to maintain. Each preprocessor has a slightly different syntax but all support the original vanilla CSS syntax as well.
 
 #### Benefits of Pre Processors
@@ -160,6 +154,3 @@ The CSS above would compile to...
 
 The plugin iterates through each declaration in the input CSS file matching values of fix of fix-legacy. In the output CSS these declarations are removed and replaced with the relevant CSS.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Getting started with PostCSS+https://cathydutton.co.uk/posts/an-introduction-to-postcss/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Getting started with PostCSS&url=https://cathydutton.co.uk/posts/an-introduction-to-postcss/)

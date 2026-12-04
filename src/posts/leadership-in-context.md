@@ -6,12 +6,6 @@ date: '2023-10-12'
 tags: Leadership
 ---
 
-[Post link](https://cathydutton.co.uk/posts/leadership-in-context/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on October 12th 2023 [Cathy Dutton](https://cathydutton.co.uk/)
-
 ## Essay question
 
 Write a 1000 word essay on the following topic...
@@ -84,6 +78,3 @@ Kelley, T. (2012). How Design Thinking can Make you a better Leader [Speech]. Co
 
 Vera, D., & Crossan, M. (2004). Strategic leadership and organizational learning. Academy of Management Review, 29(2), 222-240.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Leadership in context+https://cathydutton.co.uk/posts/leadership-in-context/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Leadership in context&url=https://cathydutton.co.uk/posts/leadership-in-context/)

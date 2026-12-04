@@ -5,13 +5,6 @@ permalink: posts/nesting-in-sass/index.html
 date: '2014-07-04'
 tags: SASS,CSS,Front End Development
 ---
-
-Post link
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on July 4th 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Sass, as well as making style sheets awesome, was created to take some of the pain out of writing css. It’s main purpose is to make code easier and quicker to write, modify and build upon. There are a lot of features within Sass which help achieve this, Variables, Lists, Mixins and loops to name a few.
 
 Nesting however does none of the above and has to be my least favourite and least used feature of Sass. Nesting delivers the complete opposite of the desired Sass effect, adding confusion to stylesheets and increasing code repetition.
@@ -250,6 +243,3 @@ Nesting however is not all bad, if used correctly. Sticking with the example fro
 
 In summary becoming to reliant on nesting can create over specific css selectors making it almost impossible to re-use code. It can also create large un manageable chunks of css that other developers will find difficult to work with (particularly if the code doesn’t fit neatly into a coding window). Nesting however does have a place if kept to a minimum (2 or 3 layers deep) and used only where necessary.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Say no to nesting+)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Say no to nesting&url=)

@@ -6,12 +6,6 @@ date: '2014-05-06'
 tags: SASS,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/https://codepen.io/cathydutton/full/BNVdoj/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on May 6th 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 After numerous rants regarding my disliking for Bootstrap and most other front end frameworks, I decided to have a go myself. The results can be found here [www.get-maze.co.uk](https://github.com/cathydutton/maze), an easy to customise grid built using Sass and HTML 5. My aim with Maze was to produce a simple to use set of mixins enabling percentage widths to be assigned to any selector in any layout.
 
 ## Why?
@@ -192,6 +186,3 @@ Finally by using @include the selectors are free from presentational classes and
 
 **Customise** – Using the existing media query mixins and variables as a guide any number of break points can be created ensuring the site is fully fluid. Maze will work for 8, 12 & 16 column layouts, and has an easily adjustable gutter width percentages.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Maze a responsive grid framework+https://cathydutton.co.uk/posts/https://codepen.io/cathydutton/full/BNVdoj/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Maze a responsive grid framework&url=https://cathydutton.co.uk/posts/https://codepen.io/cathydutton/full/BNVdoj/)

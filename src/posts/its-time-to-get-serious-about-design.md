@@ -6,6 +6,125 @@ date: '2025-08-07'
 tags: Service Design,Design
 ---
 
-[![Liam McMurray](https://avatars.webmention.io/cdn.bsky.app/c51754bee3c8146d8d1ae57db8be4e85518f7bc55f472916adcc154b70671837.jpg) **Liam McMurray**](https://bsky.app/profile/liammcmurray.bsky.social/post/3lwgx3gzjpc27) 15 Aug 2025 - 13:21
 
-Government wants to SAY it wants bold, digital-first transformation. Government actually wants lift & shift, rapid delivery because things are on fire everywhere. Design is seen as a blocker, a barrier to delivery, "slows things down". That perception has to change in order for design to thrive.
+Real transformation demands more than tweaking what exists and staying within our structures. If we’re serious about changing how government works, we need to get serious about design.
+
+Design has always been about solving problems. My favourite definition is Design is a creative approach to problem solving.
+
+That distinguishes it from art, and from digitising processes without actually transforming them.
+
+Real design is a process that includes:
+
+- understanding the problem
+- generating ideas and testing assumptions
+- prototyping options
+- testing with users
+- refining ideas before implementation
+
+By the end of the process, you should have a preferred solution, a clear rationale, and measures of success. You should also have created something new or changed something that exists.
+
+If that hasn’t happened, design hasn’t happened either.
+
+## What’s the problem?
+
+In digital government, design is often reduced to interface tweaks. The Alpha phase, meant for creativity, has become a box-ticking exercise. What should be an exploratory space is now focused on layout and component decisions for pre-determined websites, apps, or portals. Ideation has given way to implementation. Creativity has been replaced by compliance. A generation of designers is being conditioned to expect certainty, follow direction, and avoid ambiguity.
+
+### A crisis in creativity
+
+This is stifling creativity. A good Alpha should be messy and full of useful failure and learning. That’s why my favorite thing to ask in Alpha assessments is:
+
+What’s in the bin?
+
+That question should surface bold ideas and the insight gained from their failure. Instead, the answers are often minor: button placement or anchor text. We’re not testing enough to have anything worth discarding.
+
+I had a very recent challenge of communicating bespoke statements across multiple funding streams, produced manually year after year. It was inconsistent and unscalable.
+
+We formed a multidisciplinary team to explore:
+
+- How we could present funding data more clearly and consistently
+- And if statements could be generating automatically from existing data sets
+
+It was clearly a design challenge, messy data, reusable patterns, dynamic templates, source-data improvement. Yet with no standard UI to improve on, the team struggled. They defaulted to safe, repetitive user research rather than taking creative risks. This wasn’t a lack of effort, it was a gap in design confidence, capability, and process. When the brief wasn’t “improve this webpage,” there was no way forward.
+
+_\*Note - After hiring a new team and starting the Alpha again we are now making progress in this space._
+
+## Times are changing
+
+There are of course occasions when we need to move at pace, we can’t always design services in their entirety, and there’s definitely a place for just getting legacy [forms redesigned and online](https://cathydutton.co.uk/posts/put-that-form-online/).
+
+But the context is shifting. Real transformation is now possible. Fueled by the [Agile and Productive State](https://www.gov.uk/government/publications/a-blueprint-for-modern-digital-government/a-blueprint-for-modern-digital-government-html) plan, now is the time to reimagine our services.
+
+We need to holistically improve policies, business processes, data, and systems rather than on a piecemeal basis.
+
+But when this opportunity strikes, do we have the creative skills in-house to deliver?
+
+## The service design trap
+
+Service design should be our route out of small fixes and toward real transformation. But it’s not living up to that promise, at least not consistently.
+
+This is because we are still not getting service designers into the [right spaces](https://www.cathydutton.co.uk/posts/a-space-for-service-design/), or onto the right pieces of work. Hiring people with service design skills is one thing, but if we place them into the same teams with the same constrained brief and limited influence how can we expect things to change? The result is we’ve hired people with service design job titles, but they often end up:
+
+- Coordinating product teams
+- Leading other UCD professionals
+- Designing user interfaces
+- Running workshops or general facilitation
+
+These may be necessary tasks, but they’re not service design tasks. And over time, this separation of title from function has undermined both confidence in the role and its appeal.
+
+It has also created overlap with other digital roles in government, particularly product managers and service owners who all operate in the space of framing problems, measuring value and determining the direction and strategy for portfolios of work. That’s fine in principle; we all want better services. But the thing that should set service designers apart is the creative design process. And too often, it doesn’t.
+
+Because we scaled service design without properly and consistently creating the right spaces, with the right autonomy and creative freedom we ended up with people running workshops instead of solving problems, creating new services or changing existing ones. Worse still, because of this we lose some of the people we hired.
+
+### The loan wolf
+
+If we’re serious about wider understanding and adoption for design skills we need to be honest about how roles like service design work with others.
+
+In one of my earlier efforts to embed service design, I placed designers across portfolios individually. My thinking was they needed to see across the whole portfolio to know where to focus. But they were the only ones operating at that level. Without user research, product management and business analysis operating at the same scope there’s little to be done besides the mapping. And mapping in isolation is fairly pointless.
+
+What we need is cross-functional teams operating at service level. In my current team, we’re building a service insight squad to do just that. Their remit is to look beyond systems and processes and focus on internal and external user needs, away from the constraints of existing systems or processes. Elevating research to the service as a whole instead of usability testing, creating a real service roadmap, not a digital one. This should shift us from validating ideas or solutions to making more informed decisions about what we need to change, design, and deliver. This is a work in progress and a shift in approach that will take time to settle in.
+
+## Creating the conditions
+
+To truly transform services, we need to create the right conditions, not just add more designers.
+
+That means:
+
+- Cross-functional teams that span entire services
+- Space for creativity, ambiguity, and experimentation
+- Designers empowered to lead, not just execute
+
+As Charles Eames put it:
+
+The role of a designer is that of a very good, thoughtful host, anticipating the needs of his guests.
+
+That kind of anticipation, of designing proactively, empathetically, and with foresight, only happens when we give designers the autonomy and scope to do their work. It’s not about responding to briefs or colouring inside the lines. It’s about shaping what those lines should be in the first place.
+
+Hiring great designers isn’t enough, we must also empower them. I was recently asked if I would rather hire the best designer, or someone who understands the complexity of government or a particular policy space. The answer should be the best designer but only if we can give them the platform they need.
+
+### Advocacy vs action
+
+It’s not the job of designers to create the right conditions. That’s the job of leadership. However, so many of the interviews or assessments I run with designers still circle back to their role being primarily around advocating or creating the right conditions.
+
+That needs to change.
+
+What we do need is:
+
+- leaders who actively create the space for design to happen
+- designers who utilise that space
+- teams who are comfortable with ambiguity, experimentation, and change
+
+## Everyone’s a designer
+
+Establishing good design practice is hard enough. Yet the narrative that “everyone’s a designer” complicates things further. Yes, everyone is responsible for delivering good services, just as everyone owns the user experience. But each profession has a distinct role.
+
+I really don’t think the increase in the use of the term co-design has helped us here. Co-design when used properly can be a powerful way to put real users and their lived experience at the heart of decision making. But when used in the wrong places there’s an unrealistic burden placed on users to understand more than just their own needs and context. This removes a key responsibility of the design profession. Our job is to synthesize multiple viewpoints, user needs, and constraints, and make tough design decisions. When that doesn’t happen, design becomes committee work, or worse, the loudest voice wins.
+
+## In summary
+
+Government wants bold, digital-first transformation, but on the ground, we’re not ready. We’ve spent years advocating for design but are yet to go beyond that. There’s definitely momentum building, we’re seeing more senior roles dedicated to design and more designers moving to product and delivery roles. The right foundations are being laid to but to take this forward we need:
+
+- Leaders to take ownership of creating the right conditions for design to thrive
+- Designers to move from advocacy to action
+- Everyone to be ready to support ambiguity, experimentation, and learning.
+
+It’s time to get creative.

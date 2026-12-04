@@ -7,12 +7,6 @@ tags: SASS,CSS,Front End Development
 
 ---
 
-[Post link](https://cathydutton.co.uk/posts/css-myths/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on June 19th 2017 [Cathy Dutton](https://cathydutton.co.uk/)
-
 CSS gets a lot of stick, the internet is full of articles describing ways to fix one, or all of it's so called failings. Most of the time however, these criticisms are unfair, untrue or both. This post aims to highlight some of the common misconceptions or myths around CSS and it's capabilities.
 
 ### 1) CSS is broken
@@ -332,6 +326,3 @@ Despite these concerns frameworks can help improve a project. The important thin
 
 In summary CSS is not a bad programing language, its a very good style sheet language. The features of CSS are not secret, anyone can read up on and learn to write good CSS, if you choose not to it can become a nightmare.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=CSS Myths+https://cathydutton.co.uk/posts/css-myths/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=CSS Myths&url=https://cathydutton.co.uk/posts/css-myths/)

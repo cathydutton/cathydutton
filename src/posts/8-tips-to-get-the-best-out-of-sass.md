@@ -6,12 +6,6 @@ date: '2015-02-08'
 tags: SASS,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/8-tips-to-get-the-best-out-of-sass/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on February 8th 2015 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Article originally posted on [Sitepoint](http://www.sitepoint.com/8-tips-help-get-best-sass/).
 
 Sass creates Syntactically Awesome Style sheets, or at least thats what it is supposed to do. When used effectively, Sass helps to build scalable and DRY CSS. When used incorrectly however, Sass can actually increase file size and add unnecessary or duplicate code. Below is a series of hints and tips to help you get the best out of Sass…
@@ -305,6 +299,3 @@ Creating an endless list of variables without clear usage, or a complex function
 
 That’s it for this list of Sass tips. You might not agree with all of these. Sass is still a fairly new technology so we’re continuing to learn new best practices with it. If you have your own suggestions, feel free to offer a comment.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=8 Tips to Help You Get the Best out of Sass+https://cathydutton.co.uk/posts/8-tips-to-get-the-best-out-of-sass/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=8 Tips to Help You Get the Best out of Sass&url=https://cathydutton.co.uk/posts/8-tips-to-get-the-best-out-of-sass/)

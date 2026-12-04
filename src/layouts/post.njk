@@ -2,21 +2,27 @@
 layout: base.njk
 ---
 
-<article class="post">
+<article class="post h-entry">
   <header class="post__header">
-    <h1>{{ title }}</h1>
+    <h1 class="p-name">{{ title }}</h1>
     <div class="post__details">
-      <time datetime="{{ page.date | htmlDateString }}">
+      <time class="dt-published" datetime="{{ page.date | htmlDateString }}">
         {{ page.date | readableDate }}
       </time>
       <span> | </span>
       <span>{{ content | readingTime }} read</span>
     </div>
+    <a class="u-url" href="{{ page.url | url | absoluteUrl(site.url) }}" hidden>{{ title }}</a>
+    <a class="u-author h-card" href="{{ site.url }}" hidden>{{ site.author.name }}</a>
+    <a class="u-bridgy-fed" href="https://fed.brid.gy/" hidden>Bridgy Fed</a>
   </header>
 
-  <main class="post__content">
+  <main class="post__content e-content">
     {{ content | safe }}
   </main>
+
+  {% set postUrl = site.url + page.url %}
+  {% webmentions postUrl %}
 
   <aside class="post__aside">
     <div class="post__tags">

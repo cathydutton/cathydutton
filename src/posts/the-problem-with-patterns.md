@@ -7,12 +7,6 @@ tags: Design
 
 ---
 
-[Post link](https://alistapart.com/article/problem-with-patterns/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on August 14th 2018 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Originally posted on [A List Apart](https://alistapart.com/article/problem-with-patterns)
 
 It started off as an honest problem with a brilliant solution. As the ways we use the web continue to grow and evolve, we, as its well-intentioned makers and stewards, needed something better than making simple collections of pages over and over again.
@@ -176,6 +170,3 @@ A design pattern library can range from being thorough, trying to cover all the 
 
 When working with any level of design system, we should remind ourselves of our abilities to think, and not miss the forest for the trees.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=The problem with patterns+https://alistapart.com/article/problem-with-patterns/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=The problem with patterns&url=https://alistapart.com/article/problem-with-patterns/)

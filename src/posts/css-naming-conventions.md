@@ -6,12 +6,6 @@ date: '2014-03-28'
 tags: CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/css-naming-conventions/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on March 28th 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Back when front end frameworks like Foundation were built using css instead of Sass the class names were presentational as opposed to semantic. The mark up used in grid systems was similar to the code example below.
 
 ```
@@ -89,6 +83,3 @@ $error-color: $blue;
 
 An example of the code used above can be found on [GitHub](https://github.com/cathydutton/bear/blob/master/src/sass/base/_base.scss).
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=What's in a name+https://cathydutton.co.uk/posts/css-naming-conventions/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=What's in a name&url=https://cathydutton.co.uk/posts/css-naming-conventions/)

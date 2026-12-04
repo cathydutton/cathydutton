@@ -6,12 +6,6 @@ date: '2014-06-13'
 tags: SASS,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/sass-structure-layout-and-theme-files/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on June 13th 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Following on from this post [‘Separate Your Layout and skin Sass files’](/posts/separate-your-layout-sass "Layout Sass file") I put together a larger working example to further demonstrate the theory.
 
 ## Base stylesheet – style.scss
@@ -335,6 +329,3 @@ The media query sass file holds all the device dependant css. Keeping this in a 
 }
 ```
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Sass structure and layout and theme files+https://cathydutton.co.uk/posts/sass-structure-layout-and-theme-files/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Sass structure and layout and theme files&url=https://cathydutton.co.uk/posts/sass-structure-layout-and-theme-files/)

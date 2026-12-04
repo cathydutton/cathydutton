@@ -6,12 +6,6 @@ date: '2014-01-03'
 tags: Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/the-end-of-jquery-slide/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on January 3rd 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 With the current focus on conversion rate optimisation, load time and page speed it may finally be time to move away from the currently over used jQuery sliding banners.
 
 Having a full width image slider has almost become standards practice over the past few years, often with poor navigation and large amounts of important content hidden from view. Not only do sliders increase page size and limit the impact of any calls to action used within them, they are also off putting and can have a negative effect on conversion. This view is backed up by this article [dont use automatic image sliders or carousels ignore the fad](http://conversionxl.com/dont-use-automatic-image-sliders-or-carousels-ignore-the-fad/) written by Peep Laja.
@@ -20,6 +14,3 @@ In my opinion the header area of a website can be used much more effectively wit
 
 Despite this I am not completely against the use of jQuery to order content within a website. When used properly fading slides, accordions and tabs can be an effective way of displaying large amounts of text in a user friendly and intuitive manner. If used correctly Jquery plugins can even aid a websites conversion. In order to achieve this a clear navigation would need to be displayed ensuring that the user is in control of the content they see.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=The end of jQuery sliders+https://cathydutton.co.uk/posts/the-end-of-jquery-slide/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=The end of jQuery sliders&url=https://cathydutton.co.uk/posts/the-end-of-jquery-slide/)

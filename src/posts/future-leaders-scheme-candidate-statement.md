@@ -6,12 +6,6 @@ date: '2023-09-28'
 tags: Leadership
 ---
 
-[Post link](https://cathydutton.co.uk/posts/gth/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on September 28th 2023 [Cathy Dutton](https://cathydutton.co.uk/)
-
 ## The brief
 
 As part of the application I was asked to complete a candidate statement answering 3 questions:
@@ -44,6 +38,3 @@ I am passionate about the role design can play in wider government strategy, and
 
 I want to use the opportunities the FLS would bring to help me broaden my understanding of Government and learn the skills I will need to widen this approacah so that I can start to impact delivery on a larger scale.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Candidate Statement - 2022+https://cathydutton.co.uk/posts/gth/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Candidate Statement - 2022&url=https://cathydutton.co.uk/posts/gth/)

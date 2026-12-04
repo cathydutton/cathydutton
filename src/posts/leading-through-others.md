@@ -6,12 +6,6 @@ date: '2023-11-19'
 tags: Leadership
 ---
 
-[Post link](https://cathydutton.co.uk/posts/leading-through-others/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on November 19th 2023 [Cathy Dutton](https://cathydutton.co.uk/)
-
 ## Essay question
 
 Write a 2000 word essay on the following topic...
@@ -165,6 +159,3 @@ Parker, D., Holesgrove, M., & Pathak, R. (2015). Improving productivity with sel
 
 Zhang, X., Cao, Q., & Tjosvold, D. (2011). Linking transformational leadership and team performance: A conflict management approach. Journal of Management Studies, 48(7), 1586-1611. https://doi.org/10.1111/j.1467-6486.2010.00974.x
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Leading through others+https://cathydutton.co.uk/posts/leading-through-others/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Leading through others&url=https://cathydutton.co.uk/posts/leading-through-others/)

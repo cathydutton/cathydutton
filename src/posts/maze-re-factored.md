@@ -6,12 +6,6 @@ date: '2015-02-07'
 tags: SASS,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/maze-re-factored/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on February 7th 2015 [Cathy Dutton](https://cathydutton.co.uk/)
-
 The original Maze framework was written in 2013 with the aim of removing column markup and creating a more semantic system. The grid was also developed with flexibility in mind aiming to create a basic starting point for any responsive layout. Maze was able to support any grid column size, with configurable margins and push values that could be updated from row to row. The direction in which elements stacked was also configurable. Documentation on how Maze worked can be found [here](/posts/https://codepen.io/cathydutton/full/BNVdoj).
 
 Over the past year I have used Maze on numerous front end projects and have been pleased with the results. There has however been a couple of sticking points. Firstly in order for the grid mixin to work all designs/layouts must conform to the layout specified in the $grid-columns variable. Secondly the margin is applied only to the left of each element with the last child having no margin. This is fine for the desktop view but as the site responds the margins have to be reset for consistency.
@@ -218,6 +212,3 @@ right-fold {
 
 [View Maze demo](http://cathydutton.github.io/postcss-maze/ "Maze demo")
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Maze Re-factored+https://cathydutton.co.uk/posts/maze-re-factored/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Maze Re-factored&url=https://cathydutton.co.uk/posts/maze-re-factored/)

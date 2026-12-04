@@ -6,12 +6,6 @@ date: '2014-06-18'
 tags: SASS,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/sass-variables-and-how-to-use-them/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on June 18th 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Sass variables are used to store information that you want to reuse throughout your project. Using variables allows you to make site wide changes by adjusting just one value, making updates much simpler and quicker.
 
 Despite being one of the most basic features of Sass variables are still often misused…
@@ -114,6 +108,3 @@ $tab-color: $grey;
 @import modules/_tabs.scss;
 ```
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Sass variables and how to use them+https://cathydutton.co.uk/posts/sass-variables-and-how-to-use-them/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Sass variables and how to use them&url=https://cathydutton.co.uk/posts/sass-variables-and-how-to-use-them/)

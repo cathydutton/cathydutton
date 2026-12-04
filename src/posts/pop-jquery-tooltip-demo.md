@@ -6,12 +6,6 @@ date: '2014-04-16'
 tags: jQuery,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/pop-jquery-tooltip-demo/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on April 16th 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Pop is a simple to use, responsive jQuery tooltip with css animations. The jQuery is written below and includes a click function as well a hover to support desktop and touch screen devices.
 
 [View demo](https://codepen.io/cathydutton/pen/yctrI)
@@ -244,6 +238,3 @@ h2 {
 }
 ```
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Pop jQuery tooltip demo+https://cathydutton.co.uk/posts/pop-jquery-tooltip-demo/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Pop jQuery tooltip demo&url=https://cathydutton.co.uk/posts/pop-jquery-tooltip-demo/)

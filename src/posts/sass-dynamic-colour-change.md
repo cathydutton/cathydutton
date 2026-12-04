@@ -6,12 +6,6 @@ date: '2014-05-15'
 tags: SASS,CSS,Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/sass-dynamic-colour-change/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on May 15th 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 When building the website for [Maze](https://github.com/cathydutton/maze) I wanted to display the content on one page with a downward scroll. Each section or slide would therefore need to have a different background colour to emphasise the content change.
 
 To achieve this I took advantage of some of the new features in Sass. Firstly using variables I was able to store my colour values…
@@ -59,6 +53,3 @@ The loop generates the css code for each slide takeing the relavant value for $b
 
 A working example can be found on [Codepen](http://codepen.io/cathydutton/pen/ndfHh)
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Sass dynamic colour change+https://cathydutton.co.uk/posts/sass-dynamic-colour-change/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Sass dynamic colour change&url=https://cathydutton.co.uk/posts/sass-dynamic-colour-change/)

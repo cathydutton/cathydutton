@@ -6,12 +6,6 @@ date: '2023-09-22'
 tags: Service Design,Design
 ---
 
-[Post link](https://cathydutton.co.uk/posts/is-this-service-design/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on September 22nd 2023 [Cathy Dutton](https://cathydutton.co.uk/)
-
 As Lou Downe said in [What we mean by service design](https://gds.blog.gov.uk/2016/04/18/what-we-mean-by-service-design/):
 
 > If your business was making chairs, you’d hire a furniture designer - government needs service designers to design the services it provides
@@ -213,6 +207,3 @@ Some of the key takeaways have been:
 * there is a constant balancing act between improving what exists and planning for what could exist
 * before we can really progress we need to design our internal structures and design a process for how work is created and delivered
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Is this service design?+https://cathydutton.co.uk/posts/is-this-service-design/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Is this service design?&url=https://cathydutton.co.uk/posts/is-this-service-design/)

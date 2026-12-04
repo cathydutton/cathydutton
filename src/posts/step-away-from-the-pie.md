@@ -6,12 +6,6 @@ date: '2014-01-07'
 tags: Front End Development
 ---
 
-[Post link](https://cathydutton.co.uk/posts/step-away-from-the-pie/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on January 7th 2014 [Cathy Dutton](https://cathydutton.co.uk/)
-
 Over the last few years along with most website designers I found myself increasingly using css3 properties such as text shadow, box shadow and rounded corners. Although subtle these features add style and depth to a website’s design and allow for that little bit extra in terms of detail.
 
 In the past a first thought has always been “how is this going to look in older versions of IE?”. I experimented with a few fallbacks including jQuery corners, but eventually settled with css pie. At first it provided everything I needed allowing me to use multiple css3 styles with only one plug in that would work seamlessly across all browsers without compromise.
@@ -22,6 +16,3 @@ In light of this my approach of late has changed, instead of doing everything po
 
 I’m now a believer that a site should ‘Fall back gracefully’ everything will work as excepted and the overall layout will be consistent, but the little extras provided by css3 will no longer be present beyond IE 9.
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=Step away from the pie+https://cathydutton.co.uk/posts/step-away-from-the-pie/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=Step away from the pie&url=https://cathydutton.co.uk/posts/step-away-from-the-pie/)

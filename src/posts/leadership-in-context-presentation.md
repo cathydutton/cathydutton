@@ -6,12 +6,6 @@ date: '2023-10-21'
 tags: Leadership
 ---
 
-[Post link](https://cathydutton.co.uk/posts/leadership-in-context-presentation/)
-
-[bridgy link](https://brid.gy/publish/twitter)
-
-Published on October 21st 2023 [Cathy Dutton](https://cathydutton.co.uk/)
-
 ## The brief
 
 Question:
@@ -174,6 +168,3 @@ Sinek, S. (2011). Start with why: How great leaders inspire everyone to take act
 
 Yukl, G., & Mahsud, R. (2010). Why flexible and adaptive leadership is essential. American Psychologist, 65(4), 301–317. https://doi.org/10.1037/a0019835
 
-[Share on Bluesky](https://bsky.app/intent/compose?text=My leadership story+https://cathydutton.co.uk/posts/leadership-in-context-presentation/)
-
-[Share on Twitter](https://twitter.com/intent/tweet?text=My leadership story&url=https://cathydutton.co.uk/posts/leadership-in-context-presentation/)
