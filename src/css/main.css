@@ -1,12 +1,13 @@
 @import 'global.css';
 @import 'variable.css';
-@import 'prism-theme.css';
 @import 'typography.css';
 @import 'post-list.css';
+@import 'portfolio-list.css';
 @import 'hero.css';
 @import 'header.css';
 @import 'footer.css';
 @import 'post.css';
+@import 'portfolio.css';
 @import 'about.css';
 
 .layout-wrapper {
