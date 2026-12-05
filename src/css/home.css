@@ -1,0 +1,56 @@
+.work-history {
+  margin-bottom: 0;
+}
+
+.work-logo {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.375rem, 1fr));
+  grid-template-rows: auto auto auto;
+  gap: 0.5rem;
+  list-style: none;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.work-logo__item {
+  display: contents;
+  list-style: none;
+}
+
+.work-logo__item a {
+  display: inline;
+  padding: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.work-logo__item a:hover img,
+.work-logo__item a:active img,
+.work-logo__item a:focus-visible img {
+  opacity: 0.7;
+}
+
+.work-logo__item a:hover,
+.work-logo__item a:active,
+.work-logo__item a:focus-visible {
+  border: 0;
+  box-shadow: none;
+}
+
+.work-logo__item img {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-template-rows: subgrid;
+  width: 100%;
+  max-width: 10rem;
+  max-height: 4.5rem;
+  margin-top: 0;
+  padding: 0;
+  border: 0;
+  mix-blend-mode: normal;
+  object-fit: contain;
+}
+
+.work-logo__item a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

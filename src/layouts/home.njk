@@ -9,9 +9,7 @@ layout: base
     <div class="intro">
       <img src="{{ image | url }}" alt="Cathy Dutton" class="home__image">
       {{ homeContent[0] | safe }}
-    </div>
-
-    {% if site.socialLinks %}
+      {% if site.socialLinks %}
       <ul class="hero__social-links">
         {% for item in site.socialLinks %}
           {% set externalAttribute = '' %}
@@ -19,13 +17,20 @@ layout: base
           {% if item.external %}
             {% set externalAttribute = 'target="_blank" rel="noopener noreferrer"' %}
           {% endif %}
-
-          <li>
-            <a href="{{ item.url | url }}" {{ externalAttribute | safe }}>{{ item.text }}</a>
-          </li>
+           <li>
+              <a href="{{ item.url | url }}" {{ externalAttribute | safe }}" class="anchor social-media__anchor" target="_blank" rel="noopener">
+                 <span class="visually-hidden">{{ item.description }}</span>
+                  <svg version="1.1" width="100" height="100" role="img" viewBox="{{ item.viewBox }}" aria-labelledby="{{ item.title }}TitleFooter {{ item.title }}DescFooter">
+                    <title id="{{ item.text }}TitleFooter">{{ item.text }}</title>
+                      <desc id="{{ item.text }}DescFooter">link to {{ item.text }} profile</desc>
+                      <path d="{{ item.path }}"/>
+                  </svg>
+		 	          </a>             
+            </li>
         {% endfor %}
       </ul>
-    {% endif %}
+      {% endif %}
+    </div>
   </div>
 
 </header>

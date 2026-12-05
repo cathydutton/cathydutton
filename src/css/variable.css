@@ -1,5 +1,5 @@
 :root {
-  --accent: #0074d9;
+  --accent: hsl(348, 100%, 76%); 
   --background: #fffffe;
   --color: rgb(41, 41, 41);
   --color-80: rgba(41, 41, 41, .8);
@@ -11,5 +11,6 @@
   --colour-grey-light: hsl(0, 0%, 95%);
   --colour-pink: hsl(348, 100%, 76%);
   --colour-pink-light: hsl(351, 100%, 84%);
+  --colour-grey-dark: #797777;
 }
 
