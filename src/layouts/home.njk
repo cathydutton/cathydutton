@@ -43,7 +43,7 @@ layout: base
   {{ homeContent[2] | safe }}
   <ul class="work-history work-logo">
   {% for item in workHistory %}
-  <li class="work-logo__item"><a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ item.name }} website"><img src="{{ item.logo }}" alt="{{ item.name }}"></a></li>
+  <li class="work-logo__item" style="--logo-column-span: {{ item.width / 275 }}; --logo-row-span: {{ item.height / 150 }}"><a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ item.name }} website"><img src="{{ item.logo }}" alt="{{ item.name }}" width="{{ item.width }}" height="{{ item.height }}"></a></li>
   {% endfor %}
 </ul>
 </section>

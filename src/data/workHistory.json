@@ -2,81 +2,113 @@
   {
     "name": "Department for Education",
     "url": "https://www.gov.uk/government/organisations/department-for-education",
-    "logo": "/images/work/dfe-logo.JPG"
+    "logo": "/images/work/dfe-logo.JPG",
+    "width": 275,
+    "height": 150
   },
   {
     "name": "Education and Skills Funding Agency",
     "url": "https://www.gov.uk/government/organisations/education-and-skills-funding-agency",
-    "logo": "/images/work/esfa-logo.JPG"
+    "logo": "/images/work/esfa-logo.JPG",
+    "width": 275,
+    "height": 150
   },
   {
     "name": "Defra",
     "url": "https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs",
-    "logo": "/images/work/defra-logo.jpg"
+    "logo": "/images/work/defra-logo.jpg",
+    "width": 275,
+    "height": 150
   },
   {
     "name": "Environment Agency",
     "url": "https://www.gov.uk/government/organisations/environment-agency",
-    "logo": "/images/work/environment-agency-logo.jpg"
+    "logo": "/images/work/environment-agency-logo.jpg",
+    "width": 275,
+    "height": 150
   },
   {
     "name": "Barclays",
     "url": "https://www.barclays.co.uk/",
-    "logo": "/images/work/barclays-logo.jpg"
+    "logo": "/images/work/barclays-logo.jpg",
+    "width": 275,
+    "height": 150
   },
   {
     "name": "The Hut Group",
     "url": "https://www.thg.com/",
-    "logo": "/images/work/the-hut-group-logo.jpg"
+    "logo": "/images/work/the-hut-group-logo.jpg",
+    "width": 550,
+    "height": 150
   },
   {
     "name": "AO.com",
     "url": "https://ao.com/",
-    "logo": "/images/work/ao.com-logo.jpg"
+    "logo": "/images/work/ao.com-logo.jpg",
+    "width": 275,
+    "height": 150
   },
   {
     "name": "Get The Label",
     "url": "https://www.getthelabel.com/",
-    "logo": "/images/work/get-the-label-logo.jpg"
+    "logo": "/images/work/get-the-label-logo.jpg",
+    "width": 275,
+    "height": 150
   },
   {
     "name": "Myprotein",
     "url": "https://www.myprotein.com/",
-    "logo": "/images/work/my-protein-logo.jpg"
+    "logo": "/images/work/my-protein-logo.jpg",
+    "width": 275,
+    "height": 150
   },
   {
     "name": "Mobile by Sainsbury's",
     "url": "http://www.phoneshopbysainsburys.co.uk/",
-    "logo": "/images/work/mobile-by-sainsbury's-logo.jpg"
+    "logo": "/images/work/mobile-by-sainsbury's-logo.jpg",
+    "width": 275,
+    "height": 150
   },
   {
     "name": "Elizabeth Arden",
     "url": "https://www.elizabetharden.co.uk/",
-    "logo": "/images/work/elizabeth-arden-logo.jpg"
+    "logo": "/images/work/elizabeth-arden-logo.jpg",
+    "width": 275,
+    "height": 300
   },
   {
     "name": "EE",
     "url": "https://ee.co.uk/",
-    "logo": "/images/work/ee-logo.jpg"
+    "logo": "/images/work/ee-logo.jpg",
+    "width": 275,
+    "height": 300
   },
   {
     "name": "Tropic Skincare",
     "url": "https://www.tropicskincare.com/",
-    "logo": "/images/work/tropic-skincare-logo.jpg"
+    "logo": "/images/work/tropic-skincare-logo.jpg",
+    "width": 275,
+    "height": 150
   },
   {
     "name": "Nintendo",
     "url": "https://store.nintendo.co.uk/",
-    "logo": "/images/work/nintendo-logo.jpg"
+    "logo": "/images/work/nintendo-logo.jpg",
+    "width": 550,
+    "height": 150
   },
   {
     "name": "Creare",
     "url": "https://www.creare.co.uk/",
-    "logo": "/images/work/creare-logo.jpg"
+    "logo": "/images/work/creare-logo.jpg",
+    "width": 275,
+    "height": 150
   },
   {
     "name": "Zavvi",
     "url": "https://www.zavvi.com/",
-    "logo": "/images/work/zavvi-logo.jpg"
+    "logo": "/images/work/zavvi-logo.jpg",
+    "width": 275,
+    "height": 150
   }
 ]
