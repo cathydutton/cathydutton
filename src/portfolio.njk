@@ -2,12 +2,7 @@
 layout: base.njk
 title: Portfolio
 description: Selected projects led or delivered by Cathy Dutton.
-pagination:
-  data: collections.projects
-  size: 10
-  reverse: true
-  alias: projects
-permalink: /portfolio/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}
+permalink: /portfolio/
 ---
 
 <section class="project-list__wrapper">
@@ -16,5 +11,4 @@ permalink: /portfolio/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageN
 
 I have worked on a range of projects for creative agencies, small businesses, global brands and government departments, helping the teams I have worked with create user-focused, accessible and intuitive services.
   {% include "projects-list.njk" %}
-  {% include "pagination.njk" %}
 </section>
