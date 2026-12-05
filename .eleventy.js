@@ -440,6 +440,19 @@ module.exports = function (eleventyConfig) {
     return content.substr(0, content.lastIndexOf(' ', 200)) + '...';
   });
 
+  eleventyConfig.addFilter('splitAtMarker', (content, marker) => {
+    const source = String(content || '');
+    const markerIndex = source.indexOf(marker);
+    if (markerIndex === -1 || source.indexOf(marker, markerIndex + marker.length) !== -1) {
+      throw new Error(`Expected exactly one "${marker}" marker in homepage content`);
+    }
+
+    return [
+      source.slice(0, markerIndex),
+      source.slice(markerIndex + marker.length),
+    ];
+  });
+
   eleventyConfig.addFilter('readableDate', (dateObj) => {
     return DateTime.fromJSDate(dateObj, { zone: 'utc' }).toFormat(
       'dd LLL yyyy'

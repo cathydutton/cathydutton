@@ -2,10 +2,13 @@
 layout: base
 ---
 
+{% set homeContent = content | splitAtMarker('<!-- main-content -->') %}
+
 <header class="hero">
   <div class="hero-content">
     <div class="intro">
-      {{ content | safe }}
+      <img src="{{ image | url }}" alt="Cathy Dutton" class="home__image">
+      {{ homeContent[0] | safe }}
     </div>
 
     {% if site.socialLinks %}
@@ -26,6 +29,19 @@ layout: base
   </div>
 
 </header>
+
+<section class="home-content">
+  {{ homeContent[1] | safe }}
+</section>
+
+<section class="home-content">
+  {{ homeContent[2] | safe }}
+  <ul class="work-history work-logo">
+  {% for item in workHistory %}
+  <li class="work-logo__item"><a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ item.name }} website"><img src="{{ item.logo }}" alt="{{ item.name }}"></a></li>
+  {% endfor %}
+</ul>
+</section>
 
 <section class="post-list__wrapper">
   <h2 class="post-list__heading">Recent Posts</h2>
