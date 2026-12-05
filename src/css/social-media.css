@@ -36,9 +36,9 @@
 
 .social-media__anchor:hover svg,
 .social-media__anchor:focus svg {
-  color: var(--colour-grey-drak);
-  fill: var(--colour-grey-dark);
-  border: 1px solid var(--colour-grey-dark);
+  color: var(--colour-pink);
+  fill: var(--colour-pink);
+  border: 1px solid var(--colour-pink);
   background: var(--colour-pink-light);
   transform: scale(1.1);
 }

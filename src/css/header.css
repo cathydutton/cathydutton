@@ -3,7 +3,6 @@
   width: 100%;
   text-transform: capitalize;
   text-transform: uppercase;
-  margin-bottom: 4rem;
 }
 
 .header__content {
@@ -20,7 +19,7 @@
 }
 
 .site-title {
-  font-size: var(--text-xl);
+  font-size: var(--text-3xl);
   margin-top: 1rem;
   margin-bottom: 1rem;
 }
@@ -44,10 +43,12 @@
 }
 
 .nav__list a {
+  position: relative;
   color: rgb(117, 117, 117);
   text-decoration: none;
   margin-top: 1rem;
   margin-bottom: 1rem;
+  border-bottom: solid 1px #e6e6e6
 }
 
 .nav__list li {
@@ -59,5 +60,22 @@
 }
 
 .nav__list a:hover {
-  color: rgb(41, 41, 41);
+  color: var(--colour-pink)
+}
+
+.nav__list a::before {
+  display: block;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  transition: width 0.3s ease-in-out;
+  border-bottom: solid 1px var(--colour-pink);
+  width: 0;
+  height: 1px;
+  content: '';
+}
+
+.nav__list a:hover::before,
+.nav__list a:focus-visible::before {
+  width: 100%;
 }

@@ -141,7 +141,8 @@
               {% endfor %}
             {% endif %}
           </ul>
-          <ul>
+          <nav class="footer__nav" aria-label="Footer navigation">
+            <ul>
             {% if site.footerLinks %}
 
               {% for item in site.footerLinks %}
@@ -156,7 +157,8 @@
                 </li>
               {% endfor %}
             {% endif %}
-          </ul>
+            </ul>
+          </nav>
 
           {% if site.showFooterAttribution %}
             <p class="footer__attribution">

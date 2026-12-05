@@ -1,6 +1,7 @@
 .hero {
   display: flex;
   flex-direction: column;
+  margin-bottom: 2em;
 }
 
 .hero-content {
@@ -13,7 +14,7 @@
   border-radius: 50%;
   width: clamp(8rem, 35vw, 16rem);
   height: clamp(8rem, 35vw, 16rem);
-  margin: 0 1.5rem 1rem 0;
+  margin: 0 2.5rem 1rem 0;
   object-fit: cover
 }
 

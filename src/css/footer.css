@@ -35,3 +35,35 @@
   margin-right: 2rem;
 }
 
+.footer__nav li:last-child {
+  margin-right: 0;
+}
+
+.footer__nav a {
+  position: relative;
+  border-bottom: 1px solid #e6e6e6;
+  color: rgb(117, 117, 117);
+  text-decoration: none;
+}
+
+.footer__nav a:hover {
+  color: var(--colour-pink);
+}
+
+.footer__nav a::before {
+  display: block;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  transition: width 0.3s ease-in-out;
+  border-bottom: 1px solid var(--colour-pink);
+  width: 0;
+  height: 1px;
+  content: '';
+}
+
+.footer__nav a:hover::before,
+.footer__nav a:focus-visible::before {
+  width: 100%;
+}
+
