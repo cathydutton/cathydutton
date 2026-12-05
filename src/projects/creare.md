@@ -24,13 +24,9 @@ Main responsibilities:
 
 
 * Managing a small team of designers and developers
-
 * Producing design concepts and prototypes to tight deadlines
-
 * Front end development and testing across multiple browsers, platforms, and devices
-
 * Project management of Magento and WordPress projects, delivering on time and meeting financial targets
-
 * Training and supporting junior team members
 
 

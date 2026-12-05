@@ -101,12 +101,29 @@
   text-decoration: underline;
 }
 
+.listing-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.listing-pagination ol {
+  display: flex;
+  list-style: none;
+  gap: 0.5rem;
+}
+
+.listing-pagination [aria-current="page"] {
+  font-weight: bold;
+}
+
 .all-posts-link {
   margin-top: 4rem;
   width: fit-content;
   display: inline-block;
-  margin-left: auto;
-  margin-right: auto;
   font-size: var(--text-lg);
   text-decoration: underline;
   color: currentColor;

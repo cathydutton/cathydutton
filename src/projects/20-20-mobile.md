@@ -21,17 +21,11 @@ Main responsibilities:
 
 
 * Working to strict brand guidelines to produce design concepts and visuals
-
 * Front end development and testing across multiple browsers, platforms, and devices
-
 * Magento site set up and development
-
 * Producing working prototypes to present to key stakeholders
-
 * Design and development of a white label Magento store
-
 * Working as part of an agile delivery team
-
 * Liaising with third party design partners to produce estimates and road maps
 
 

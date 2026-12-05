@@ -15,15 +15,10 @@ I completed a degree in product design and development at the University of Salf
 
 
 * User research and persona development
-
 * Sketch work
-
 * Foam and card model making
-
 * Computer modeling and animation
-
 * Technical drawing
-
 * Graphic design
 
 

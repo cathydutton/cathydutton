@@ -18,11 +18,8 @@ Main responsibilities:
 
 
 * Writing production-ready, front-end code, testing and managing releases
-
 * Running a/b and multivariate tests to validate research and prove commercial worth.
-
 * Carrying out code reviews and re-factoring legacy CSS
-
 * Work in a multidisciplinary team to improve the user experience and site performance
 
 

@@ -21,17 +21,11 @@ Main responsibilities:
 
 
 * Front end development and testing across multiple browsers, platforms, and devices
-
 * Training and supporting junior team members
-
 * Produce Sass and CSS best practice guidelines and presentations
-
 * Creation and optimisation of platform wide features for easy integration and reuse
-
 * New site development and integration
-
 * Implantation of linting tools to improve the coding standards and help build towards a coding style guide.
-
 * Running a/b and multivariate tests using the in-house experimentation service
 
 

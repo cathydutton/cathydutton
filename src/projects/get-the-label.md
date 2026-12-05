@@ -18,15 +18,10 @@ Main responsibilities:
 
 
 * Design weekly emails for a variety of marketing campaigns and customer interaction
-
 * Creation of reports monitoring the success of each digital campaign
-
 * Design and update the sites landing page on a weekly basis
-
 * Develop a bespoke Wordpress theme for use as a new marketing and communication channel
-
 * Site wide front end development and testing across multiple browsers, platforms, and devices
-
 * Creation and development of a set of company brand and style guidelines
 
 

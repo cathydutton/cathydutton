@@ -1,5 +1,5 @@
 <section class="cards">
-    {% for post in collections.projects | reverse %}
+    {% for post in projects %}
       <article class="card-wrapper js-content-group" data-url="{{ post.url }}" data-title="{{post.data.title}}">
           <div class="card">
           <h2 class="card__title">

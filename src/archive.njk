@@ -1,6 +1,11 @@
 --- 
 layout: base.njk 
-permalink: /blog/ 
+pagination:
+  data: collections.posts
+  size: 10
+  reverse: true
+  alias: postsPage
+permalink: /blog/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}
 ---
 
 <h1>All Posts</h1>
@@ -9,5 +14,6 @@ permalink: /blog/
   {% include "tags-list.njk" %}
 </div>
 
-{% set postslist = collections.posts %}
+{% set postslist = postsPage | reverse %}
 {% include "posts-list.njk" %}
+{% include "pagination.njk" %}

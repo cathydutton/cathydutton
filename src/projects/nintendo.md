@@ -21,9 +21,7 @@ Main responsibilities:
 
 
 * Research and development on new features and site enhancements
-
 * Creating code prototypes and demos for new, engaging features
-
 * Front end development and testing across multiple browsers, platforms, and devices
 
 

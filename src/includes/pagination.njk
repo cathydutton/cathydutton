@@ -1,0 +1,21 @@
+{% if pagination.pages.length > 1 %}
+  <nav class="listing-pagination" aria-label="Pagination">
+    {% if pagination.href.previous %}
+      <a href="{{ pagination.href.previous }}" rel="prev">Previous</a>
+    {% endif %}
+    <ol>
+      {% for href in pagination.hrefs %}
+        <li>
+          {% if loop.index0 == pagination.pageNumber %}
+            <span aria-current="page">{{ loop.index }}</span>
+          {% else %}
+            <a href="{{ href }}">{{ loop.index }}</a>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ol>
+    {% if pagination.href.next %}
+      <a href="{{ pagination.href.next }}" rel="next">Next</a>
+    {% endif %}
+  </nav>
+{% endif %}

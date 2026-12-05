@@ -24,11 +24,8 @@ Main responsibilities:
 
 
 * Front end development and testing across multiple browsers, platforms, and devices
-
 * Working within the Sainsbury's brand guidelines to develop design concepts
-
 * Liaising with external design teams to produce estimates and project road maps
-
 * Working as part of an agile delivery team to support content changes in line with Sainsbury's offers and marketing campaigns
 
 

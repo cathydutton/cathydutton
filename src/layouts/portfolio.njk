@@ -15,6 +15,23 @@ layout: base.njk
     {{ content | safe }}
   </main>
 
+  <nav class="portfolio__pagination" aria-label="Project navigation">
+    {% set nextProject = collections.projects | getNextCollectionItem(page) %}
+    {% if nextProject %}
+      <a href="{{ nextProject.url | url }}">
+        <span>← Next project</span>
+        <span>{{ nextProject.data.title }}</span>
+      </a>
+    {% endif %}
+
+    {% set previousProject = collections.projects | getPreviousCollectionItem(page) %}
+    {% if previousProject %}
+      <a href="{{ previousProject.url | url }}">
+        <span>Previous project →</span>
+        <span>{{ previousProject.data.title }}</span>
+      </a>
+    {% endif %}
+  </nav>
 
 </article>
 

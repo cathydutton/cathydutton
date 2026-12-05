@@ -21,9 +21,7 @@ During the project I was responsible for:
 
 
 * Mapping out the end to end user journey, highlighting touch points with the EA, other agencies and some of the main pain points
-
 * Working with the fisheries department, bailiffs, marketing teams, call centre staff and anglers to get a clearer understanding of the as is service
-
 * Mapping out to be end to end service.
 
 
@@ -37,13 +35,9 @@ Throughout the process key themes emerged across the service:
 
 
 * *Trust* - Lack of understanding and visibility around the EA, how licence money is spent and what's being done to improve Angling
-
 * *Transparency*- Clearer communication around where licence money is spent, what the EA does and how to be a compliant angler
-
 * *Communication* - Mixed messages around compliance and participation, multiple messages in single interactions reducing clarity. (Marketing, compliance and education, notifacations)
-
 * *Visibility* - Lack of visibility for enforcement, maintenance and enhancement of angling
-
 * *Complexity* - Complicated rules that vary on location, water and species, as well as complicated internal process around enforcement and licence checks.
 
 
@@ -57,9 +51,7 @@ Based on these themes ideas for potential further research were developed includ
 
 
 * How might we improve the compliance and understanding of angling laws and legislation.
-
 * How might we improve communication with anglers, clearly distinguishing between sales, education and notifications.
-
 * How might we improve the interaction with anglers when checking licences.
 
 

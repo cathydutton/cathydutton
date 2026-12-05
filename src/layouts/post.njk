@@ -21,10 +21,7 @@ layout: base.njk
     {{ content | safe }}
   </main>
 
-  {% set postUrl = site.url + page.url %}
-  {% webmentions postUrl %}
-
-  <aside class="post__aside">
+    <aside class="post__aside">
     <div class="post__tags">
       {% for tag in tags | pageTags %}
         {% set tagUrl %}/tags/{{ tag }}/{% endset %}
@@ -54,5 +51,9 @@ layout: base.njk
       {% endif %}
     </nav>
   </aside>
+
+  {% set postUrl = site.url + page.url %}
+  {% webmentions postUrl %}
+
 
 </article>

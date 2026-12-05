@@ -8,6 +8,19 @@ Cards
   grid-gap: 2rem;
 }
 
+.portfolio__pagination {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.portfolio__pagination a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
 .card-wrapper {
   background: linear-gradient(180deg, var(--colour-pink) 0%, var(--colour-pink) 40%, var(--colour-grey-light) 40%);
   border: solid 1px var(--colour-grey); 

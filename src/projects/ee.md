@@ -21,9 +21,7 @@ Main responsibilities:
 
 
 * Working within the EE brand guidelines to produce design concepts for key site pages
-
 * Producing visuals for the online stores promotional banners and adverts
-
 * Front end Magento development and testing across multiple browsers, platforms, and devices
 
 

@@ -21,21 +21,13 @@ As part of my role I:
 
 
 * Grew the design team from 5 to almost 60 in 3 years
-
 * Worked with stakeholders at all levels to raise awareness and visibility of what good design looks like
-
 * Supported designers across multiple projects and business areas, building a community of practice and supporting their learning and development goals
-
 * Established the discipline of Service Design in Defra, created the right spaces for servie designers to work in and hired the first permanent team members
-
 * Influenced the procurement process for consultancies, partners, websites, and services. Helping to make sure the things we buy meet our own and Government’s design standards
-
 * Established the Defra design community by introducing regular cross Defra community meetings, weekly drop-in sessions, and slack standups to increase awareness, knowledge sharing, and team spirit
-
 * Worked with the design community to create a set of design standards for Defra and promoted these to business areas through relationship managers and portfolios
-
 * Worked with GDS to create a way for departments to share best practices and standards (not patterns or components). Starting with a mapping working group with the goal of showing what good looks like and producing some shared government standards for inclusive maps
-
 * Worked with stakeholders to raise the importance of inclusive and accessible design, leading to the recruitment of Accessibility Consultants in Defra
 
 
@@ -64,9 +56,7 @@ Component, Product and Service diagram
 
 
 * **A component** - which is a single thing that could be used on multiple products and services
-
 * **A Product** - which is a single interaction by a user with the organisation, usually one step in a larger user journey
-
 * **A Service** - A service has multiple touch-points or interactions and that’s where a service designer should be.
 
 
@@ -77,7 +67,6 @@ Whole service and collection of products diagram
 
 
 * **a whole service** - which is a collection of services together that makeup ‘a whole service’ or programme of work
-
 * **a collection of products** - which is a collection of products that don't make up one whole service
 
 
@@ -97,17 +86,11 @@ I was able to:
 
 
 * Grow the Interaction Design team from 5 to 30
-
 * Grow the Service Design team from 0 to 15
-
 * Introduce a Design Oprations role
-
 * Introduce Accessibility roles
-
 * Introduce hands on lead roles for Service Design
-
 * Introduce Design Manager roles to help support a scaling team
-
 * Hire our first design intern and set out plans to hire more junior design roles
 
 
@@ -139,13 +122,9 @@ I also set up community events to make sure designers in all offices felt like p
 
 
 * Introduce regular cross Defra community meetings, held each month we used this time to learn more about Defra worked as an organisation and had guest speakers from inside and outside of Government
-
 * Set up weekly drop-in sessions, these had no agenda and were an opportunity for people to meet other designers, get quick feedback or ask questions
-
 * Used slack for daily team updates or stand up's to increase awareness, knowledge sharing, and team spirit
-
 * Introduced Design team days for our hubs in Warrington Bristol and York, these helped people to get back into the office and meet other designers face to face
-
 * Set up tailored training with Snook for the design team based on each team member's career conversations and skills gaps/interests.
 
 

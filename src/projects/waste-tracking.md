@@ -21,15 +21,10 @@ I was part of the core project team based in Warrington working as a lead design
 
 
 * Working with a user researcher to facilitate and observe interviews, site visits and workshops
-
 * Working with the service owner and stakeholders to frame the problem and produce a challenge statement
-
 * Understanding the existing service and it's touch points with other services
-
 * Working alongside a user researcher and business analyst to theme both user and organisational needs
-
 * Creating a selection of journey maps detailing the service through the eyes of the user
-
 * Producing two detailed service blueprints for the hazardous waste process and the duty of care process
 
 
@@ -55,19 +50,12 @@ Problems:
 
 
 * Gaps in data on waste produced, recycled, treated etc
-
 * Waste crime
-
 * Mis classification of waste
-
 * Shortage of officers & data making enforcement difficult
-
 * Lack of education & knowledge of best practices
-
 * Duplicate data entry
-
 * Labor intensive & paperwork heavy processes
-
 * No level playing field for industry
 
 
@@ -90,9 +78,7 @@ User journey maps were used to create visual representations of how users exper
 
 
 * A) Landfill site owner
-
 * B) Waste broker
-
 * C) Hazardous waste data team
 
 
@@ -115,7 +101,6 @@ Two service blueprints were created:
 
 
 * A) The movement of hazardous waste
-
 * B) The movement of non hazardous waste
 
 

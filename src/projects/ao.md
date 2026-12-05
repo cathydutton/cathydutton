@@ -27,9 +27,7 @@ Main responsibilities:
 
 
 * Front end development and testing across multiple browsers, platforms, and devices
-
 * Development of a responsive Sass based framework
-
 * Production of Sass and CSS best practice guidelines
 
 

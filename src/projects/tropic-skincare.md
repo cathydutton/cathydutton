@@ -21,15 +21,10 @@ Main responsibilities:
 
 
 * Design concepts
-
 * Prototyping
-
 * Project management
-
 * Staff training
-
 * Magento development
-
 * Search engine optimisation
 
 

@@ -1,8 +1,13 @@
 ---
 layout: base.njk
-permalink: /portfolio/
 title: Portfolio
 description: Selected projects led or delivered by Cathy Dutton.
+pagination:
+  data: collections.projects
+  size: 10
+  reverse: true
+  alias: projects
+permalink: /portfolio/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}
 ---
 
 <section class="project-list__wrapper">
@@ -10,6 +15,6 @@ description: Selected projects led or delivered by Cathy Dutton.
   Over the past 15 years I have had some great opportunities to develop my skills and experience working as both a Designer and a Front End Developer.
 
 I have worked on a range of projects for creative agencies, small businesses, global brands and government departments, helping the teams I have worked with create user-focused, accessible and intuitive services.
-  {% set projectlist = collections.projects %}
   {% include "projects-list.njk" %}
+  {% include "pagination.njk" %}
 </section>
