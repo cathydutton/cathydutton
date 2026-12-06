@@ -16,7 +16,11 @@ eleventyComputed:
   title: "{{ tag | title }}"
   description: "All posts tagged “{{ tag }}”"
 ---
-<h1>{{ tag | title }}</h1>
+<h1 class="post-list__tag-heading">{{ tag | title }}</h1>
+
+<div class="tags">
+  {% include "tags-list.njk" %}
+</div>
 
 {% set postslist = collections[tag] %}
 {% include "posts-list.njk" %}

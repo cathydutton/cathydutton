@@ -2,6 +2,11 @@
   margin: 2rem 0;
 }
 
+.post-list__tag-heading {
+  margin: 2rem 0;
+}
+
+
 .tags > * {
   margin-right: 1rem;
   margin-top: 0.5rem;
@@ -16,6 +21,10 @@
 .tags a {
   text-decoration: none;
   color: rgb(117, 117, 117);
+}
+
+.tags a:hover {
+ color: var(--accent);
 }
 
 .post-list__wrapper {

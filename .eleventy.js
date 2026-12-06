@@ -280,6 +280,7 @@ function renderWebmentions(mentions, replyParents = new Map()) {
 
   let html = '<section class="webmentions" id="webmentions">';
   html += '<h2>Webmentions</h2>';
+  html += '<p>These are <a href="https://indieweb.org/Webmention">webmentions</a> via the <a href="https://indieweb.org/">IndieWeb</a> and <a href="https://webmention.io/">webmention.io</a>.</p>';
 
   const facepile = (items) => {
     if (!items.length) return '';
