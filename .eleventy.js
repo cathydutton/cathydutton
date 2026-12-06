@@ -454,6 +454,15 @@ module.exports = function (eleventyConfig) {
     ];
   });
 
+  eleventyConfig.addFilter('splitAtMarkers', (content, marker) => {
+    const source = String(content || '');
+    if (!source.includes(marker)) {
+      throw new Error(`Expected at least one "${marker}" marker in content`);
+    }
+
+    return source.split(marker);
+  });
+
   eleventyConfig.addFilter('readableDate', (dateObj) => {
     return DateTime.fromJSDate(dateObj, { zone: 'utc' }).toFormat(
       'dd LLL yyyy'

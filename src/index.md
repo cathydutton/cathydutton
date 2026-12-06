@@ -23,12 +23,12 @@ Besides this site you can also find my work in the following places:
 - Designing for the Unexpected on [A List Apart](https://alistapart.com/article/designing-for-the-unexpected/)
 - Achieving Vertical Alignment (Thanks, Subgrid!) on [CSS tricks](https://css-tricks.com/achieving-vertical-alignment-thanks-subgrid/)
 - The problem with patterns on [A List Apart](http://alistapart.com/author/cathydutton)
+- Interview [Design in Government](https://designnotes.blog.gov.uk/2017/10/11/design-in-government-the-environment-agency/)
+- GDS Podcast: [Maps in services](https://gds.blog.gov.uk/2021/11/30/podcast-maps-in-services/)
 - CSS and Sass best practices on [Sitepoint](http://www.sitepoint.com/author/cdutton/)
 - Open source projects on [Github](https://github.com/cathydutton)
 - Code snippets and design ideas on [Codepen](http://codepen.io/cathydutton/pens/popular/)
+- Maze, responsive grid framework [PostCSS plugin](https://github.com/cathydutton/postcss-maze)
 
-<!-- sub-content -->
-## Work history
 
-Over the years I have been fortunate enough to work with some amazing companies and brands. Here are a few highlights:
 

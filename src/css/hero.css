@@ -10,6 +10,7 @@
 .hero-content {
   display: block;
   border-bottom: 1px solid #e6e6e6;
+   padding: 3rem 0;
 }
 
 .home__image {
@@ -24,6 +25,7 @@
 
 .hero h1 {
   font-size: var(--text-5xl);
+  margin-top: 1rem;
 }
 
 .hero h1 span {

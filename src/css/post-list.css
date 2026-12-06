@@ -36,12 +36,16 @@
 }
 
 .post-list__item:last-child {
-  border-bottom: 1px solid rgba(230, 230, 230, 1);
+  padding-bottom: 0;
 }
 
 .post-list__title {
   font-size: var(--text-2xl);
   margin-top: 0.5rem;
+}
+
+.post-list__title::first-letter{
+  text-decoration: none;
 }
 
 .post-list__title a {

@@ -16,6 +16,7 @@
   width: 100%;
   font-size: var(--text-base);
   border-top: 1px solid rgba(230, 230, 230, 1);
+  padding-top: 1rem;
 }
 
 .footer__content > * {
@@ -33,6 +34,10 @@
 
 .footer li {
   margin-right: 2rem;
+}
+
+.footer__nav {
+  margin-top: 1rem
 }
 
 .footer__nav li:last-child {

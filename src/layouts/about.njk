@@ -2,8 +2,35 @@
 layout: base.njk
 ---
 
+{% set contentAfterMainMarker = content | splitAtMarker('<!-- main-content -->') %}
+{% set aboutSections = contentAfterMainMarker[1] | splitAtMarkers('<!-- sub-content -->') %}
+
 <div class="about">
-  <h1>About me</h1>
-  <img src="{{ image | url }}" alt="" class="about__image">
-  {{ content | safe }}
+  <section class="about__section about__intro">
+    <h1>About me</h1>
+    <img src="{{ image | url }}" alt="" class="about__image">
+    {{ aboutSections[0] | safe }}
+  </section>
+
+  <section class="about__section about__experience">
+    {{ aboutSections[1] | safe }}
+  </section>
+
+  <section class="about__section about__work-history">
+    {{ aboutSections[2] | safe }}
+    <ul class="work-history work-logo">
+      {% for item in workHistory %}
+        <li class="work-logo__item" style="--logo-column-span: {{ item.width / 275 }}; --logo-row-span: {{ item.height / 150 }}"><a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ item.name }} website"><img src="{{ item.logo }}" alt="{{ item.name }}" width="{{ item.width }}" height="{{ item.height }}"></a></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="post-list__wrapper">
+  <h2 class="post-list__heading">Recent Posts</h2>
+
+  {% set postslist = collections.posts | head(-4) %}
+  {% include "posts-list.njk" %}
+
+</section>
+
 </div>
