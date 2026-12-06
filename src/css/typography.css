@@ -35,6 +35,15 @@ h6 {
   color: rgb(41, 41, 41);
 }
 
+h1::first-letter,
+h2::first-letter,
+h3::first-letter {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--colour-pink);
+  text-underline-offset: 0.5rem;
+}
+
 h1 {
   font-size: var(--text-4xl);
 }

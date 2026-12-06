@@ -24,6 +24,10 @@
   margin-bottom: 1rem;
 }
 
+.site-title::first-letter {
+  text-decoration: none;  
+}
+
 .site-title a {
   color: rgb(6 6 6);
   text-decoration: none;
