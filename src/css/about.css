@@ -17,7 +17,21 @@
   float: right;
 }
 
-@media (min-width: 35.9375em) {
+@media (max-width: 47.99em) {
+  .about__intro h1 {
+    text-align: center;
+  }
+
+  .about__image {
+    display: block;
+    float: none;
+    width: clamp(9rem, 45vw, 12rem);
+    height: clamp(9rem, 45vw, 12rem);
+    margin: 0 auto 1.5rem;
+  }
+}
+
+@media (min-width: 48em) {
   .about__image {
     margin-left: 1rem;
     margin-top: 0.5rem;

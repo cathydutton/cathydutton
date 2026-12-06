@@ -72,3 +72,15 @@
   width: 100%;
 }
 
+@media (max-width: 47.99em) {
+  .footer__nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+  }
+
+  .footer__nav li {
+    margin-right: 0;
+  }
+}
+
