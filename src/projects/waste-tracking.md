@@ -34,10 +34,10 @@ I was part of the core project team based in Warrington working as a lead design
 Paper sketches were used to capture conversations with subject matter experts around the current waste lifecycle. Images were used to highlight loopholes in policy, areas of lost data, duplicate reporting and excess paperwork.
 
 
-![Waste tracking existing service sketch](/images/portfolio/waste-tracking/service-sketch.jpg)
-
-
-Service sketch
+<figure>
+  <img src="/images/portfolio/waste-tracking/service-sketch.jpg" alt="Waste tracking existing service sketch">
+  <figcaption>Service sketch</figcaption>
+</figure>
 
 
 ### Framing the problem
@@ -85,10 +85,10 @@ User journey maps were used to create visual representations of how users exper
 The Journey maps were not an attempt to represent the full complexity of the service. Instead they focused on one typical instance highlighting what the user encountered, how they felt and what caused them problems. These maps were used to get a better understanding of real world situations and processes.
 
 
-![User journey map example](/images/portfolio/waste-tracking/journey-map.png)
-
-
-User journey map
+<figure>
+  <img src="/images/portfolio/waste-tracking/journey-map.png" alt="User journey map example">
+  <figcaption>User journey map</figcaption>
+</figure>
 
 
 ### Service blueprints
@@ -107,10 +107,10 @@ Two service blueprints were created:
 The blueprints were used to get an understanding of the current as is process for moving waste and how this is currently supported by SEPA, NIEA, Environment Agency and NRW.
 
 
-![Service blueprint example](/images/portfolio/waste-tracking/service-blueprint.png)
-
-
-Service blueprint
+<figure>
+  <img src="/images/portfolio/waste-tracking/service-blueprint.png" alt="Service blueprint example">
+  <figcaption>Service blueprint</figcaption>
+</figure>
 
 
 ### Moving to Alpha

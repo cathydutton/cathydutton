@@ -5,10 +5,7 @@ layout: base.njk
 
 <article class="portfolio">
   <header class="portfolio__header">
-    <h1>{{ title }}</h1>
-    <div class="portfolio__details">
-      {{ title }}
-    </div>
+    <h1 class="portfolio__title">{{ title }}</h1>
   </header>
 
   <main class="portfolio__content">
@@ -19,7 +16,7 @@ layout: base.njk
     {% set nextProject = collections.projects | getNextCollectionItem(page) %}
     {% if nextProject %}
       <a href="{{ nextProject.url | url }}">
-        <span>← Next project</span>
+        <span>←</span>
         <span>{{ nextProject.data.title }}</span>
       </a>
     {% endif %}
@@ -27,8 +24,8 @@ layout: base.njk
     {% set previousProject = collections.projects | getPreviousCollectionItem(page) %}
     {% if previousProject %}
       <a href="{{ previousProject.url | url }}">
-        <span>Previous project →</span>
         <span>{{ previousProject.data.title }}</span>
+        <span>→</span>
       </a>
     {% endif %}
   </nav>

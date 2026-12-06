@@ -25,10 +25,10 @@ During the project I was responsible for:
 * Mapping out to be end to end service.
 
 
-![Service map](/images/portfolio/fishing-service/service-map.jpg)
-
-
-Service blueprint
+<figure>
+  <img src="/images/portfolio/fishing-service/service-map.jpg" alt="Service map">
+  <figcaption>Service blueprint</figcaption>
+</figure>
 
 
 Throughout the process key themes emerged across the service:
@@ -41,10 +41,10 @@ Throughout the process key themes emerged across the service:
 * *Complexity* - Complicated rules that vary on location, water and species, as well as complicated internal process around enforcement and licence checks.
 
 
-![Digital service map](/images/portfolio/fishing-service/digital-service-map.jpg)
-
-
-Digital service blueprint
+<figure>
+  <img src="/images/portfolio/fishing-service/digital-service-map.jpg" alt="Digital service map">
+  <figcaption>Digital service blueprint</figcaption>
+</figure>
 
 
 Based on these themes ideas for potential further research were developed including:

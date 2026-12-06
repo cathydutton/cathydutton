@@ -223,6 +223,11 @@ mark {
   font-size: 0.95rem;
 }
 
+figcaption {
+  font-style: italic;
+  margin-bottom: 2rem;
+}
+
 .visually-hidden {
   clip: rect(1px, 1px, 1px, 1px);
   height: 1px;

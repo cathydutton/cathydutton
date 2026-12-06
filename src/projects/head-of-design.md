@@ -49,10 +49,10 @@ These definitions are being used to create a consistent understanding of the rol
 To help with this I also created defenitions of delivery types.
 
 
-![Component, Product and Service diagram](/images/portfolio/head-of-design/product-types.jpg)
-
-
-Component, Product and Service diagram
+<figure>
+  <img src="/images/portfolio/head-of-design/product-types.jpg" alt="Component, Product and Service diagram">
+  <figcaption>Component, Product and Service diagram</figcaption>
+</figure>
 
 
 * **A component** - which is a single thing that could be used on multiple products and services
@@ -60,10 +60,10 @@ Component, Product and Service diagram
 * **A Service** - A service has multiple touch-points or interactions and that’s where a service designer should be.
 
 
-![Whole service and collection of products diagram](/images/portfolio/head-of-design/programmes-of-work.jpg)
-
-
-Whole service and collection of products diagram
+<figure>
+  <img src="/images/portfolio/head-of-design/programmes-of-work.jpg" alt="Whole service and collection of products diagram">
+  <figcaption>Whole service and collection of products diagram</figcaption>
+</figure>
 
 
 * **a whole service** - which is a collection of services together that makeup ‘a whole service’ or programme of work
@@ -94,16 +94,16 @@ I was able to:
 * Hire our first design intern and set out plans to hire more junior design roles
 
 
-![Design team size](/images/portfolio/head-of-design/team-size.jpg)
+<figure>
+  <img src="/images/portfolio/head-of-design/team-size.jpg" alt="Design team size">
+  <figcaption>Design team size</figcaption>
+</figure>
 
 
-Design team size
-
-
-![Design team structure](/images/portfolio/head-of-design/team-structure.jpg)
-
-
-Design team structure
+<figure>
+  <img src="/images/portfolio/head-of-design/team-structure.jpg" alt="Design team structure">
+  <figcaption>Design team structure</figcaption>
+</figure>
 
 
 ### Design community
@@ -128,10 +128,10 @@ I also set up community events to make sure designers in all offices felt like p
 * Set up tailored training with Snook for the design team based on each team member's career conversations and skills gaps/interests.
 
 
-![Induction board for designers](/images/portfolio/head-of-design/trello.jpg)
-
-
-Induction board for designers
+<figure>
+  <img src="/images/portfolio/head-of-design/trello.jpg" alt="Induction board for designers">
+  <figcaption>Induction board for designers</figcaption>
+</figure>
 
 
 ### Progression framework
@@ -146,16 +146,16 @@ I created a set of standard objective topics including community activities, sus
 Career discussions were also used to arrange team training to grow our in-house service design capability.
 
 
-![Porgression framework for designers](/images/portfolio/head-of-design/framework.jpg)
+<figure>
+  <img src="/images/portfolio/head-of-design/framework.jpg" alt="Porgression framework for designers">
+  <figcaption>Porgression framework for designers</figcaption>
+</figure>
 
 
-Porgression framework for designers
-
-
-![Progression routes](/images/portfolio/head-of-design/progression-routes.jpg)
-
-
-Progression routes for designers
+<figure>
+  <img src="/images/portfolio/head-of-design/progression-routes.jpg" alt="Progression routes">
+  <figcaption>Progression routes for designers</figcaption>
+</figure>
 
 
 ### Planning for the future
@@ -170,13 +170,13 @@ The same objective categories were used to create a 3-year roadmap for the desig
 **Design Operations** Day-to-day running of design and the design team. How we can do design better?
 
 
-![Delivery goals](/images/portfolio/head-of-design/delivery.jpg)
+<figure>
+  <img src="/images/portfolio/head-of-design/delivery.jpg" alt="Delivery goals">
+  <figcaption>Delivery goals</figcaption>
+</figure>
 
 
-Delivery goals
-
-
-![community goals](/images/portfolio/head-of-design/community.jpg)
-
-
-Community goals
+<figure>
+  <img src="/images/portfolio/head-of-design/community.jpg" alt="community goals">
+  <figcaption>Community goals</figcaption>
+</figure>

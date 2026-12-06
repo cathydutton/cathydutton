@@ -9,16 +9,16 @@ Cards
 }
 
 .portfolio__pagination {
-  display: flex;
-  justify-content: space-between;
-  gap: 2rem;
-  margin-top: 4rem;
+  border-top: 1px solid #e6e6e6;
+  margin-top: 0;
+  padding: 3rem 0 0 0;
+  margin-top: 2rem;
 }
 
 .portfolio__pagination a {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
+    align-items: center;
+    display: flex;
+    margin-bottom: 1rem;
 }
 
 .card-wrapper {
@@ -93,6 +93,10 @@ mix-blend-mode: overlay;
   }
   
 } 
+
+.portfolio__title, .project-list__heading {
+  margin: 2rem 0;
+}
 
 /*
 Project images

@@ -1,6 +1,6 @@
 ---
 title: "International trade"
-description: "Borders, Biosecurity and Trade Portfolio -"
+description: "Borders, Biosecurity and Trade Portfolio"
 date: 2024-10-31
 cover: "/images/portfolio/gov-cover.jpg"
 featured: true

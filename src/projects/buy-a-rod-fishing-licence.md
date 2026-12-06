@@ -75,16 +75,16 @@ We recorded pro’s and con's for each sequence and tested new user journeys wit
 We did get an idea of the key decision screens that had the biggest impact on the journey putting these screens closer to the front helped create a more streamlined experience.
 
 
-![Card sorting](/images/portfolio/fishing-licence/card-sort.jpg)
+<figure>
+  <img src="/images/portfolio/fishing-licence/card-sort.jpg" alt="Card sorting">
+  <figcaption>Card sorting exercise</figcaption>
+</figure>
 
 
-Card sorting exercise
-
-
-![User journey](/images/portfolio/fishing-licence/user-journey.jpg)
-
-
-User journey maping
+<figure>
+  <img src="/images/portfolio/fishing-licence/user-journey.jpg" alt="User journey">
+  <figcaption>User journey maping</figcaption>
+</figure>
 
 
 Outcomes:
@@ -97,16 +97,16 @@ Outcomes:
 * Allow juniors skip concession screens as they provided no added value for the users & were a blocker to under 16’s have no National Insurance number
 
 
-![Show pricing of available products](/images/portfolio/fishing-licence/price-box.jpg)
+<figure>
+  <img src="/images/portfolio/fishing-licence/price-box.jpg" alt="Show pricing of available products">
+  <figcaption>Price box design</figcaption>
+</figure>
 
 
-Price box design
-
-
-![Clearly show the details of the junior product](/images/portfolio/fishing-licence/junior-message.jpg)
-
-
-Messaging for junior anglers
+<figure>
+  <img src="/images/portfolio/fishing-licence/junior-message.jpg" alt="Clearly show the details of the junior product">
+  <figcaption>Messaging for junior anglers</figcaption>
+</figure>
 
 
 
@@ -134,16 +134,16 @@ Feedback:
 * "The question about number of rods is very confusing. I have bought a Licence for two rods and hope this allows my wife to also fish but it is not clear. This is not good"
 
 
-![Origional number of rods screen](/images/portfolio/fishing-licence/rods-origional.jpg)
+<figure>
+  <img src="/images/portfolio/fishing-licence/rods-origional.jpg" alt="Origional number of rods screen">
+  <figcaption>Original number of rods design</figcaption>
+</figure>
 
 
-Original number of rods design
-
-
-![Origional licence type screen](/images/portfolio/fishing-licence/licence-origional.jpg)
-
-
-Original license type design
+<figure>
+  <img src="/images/portfolio/fishing-licence/licence-origional.jpg" alt="Origional licence type screen">
+  <figcaption>Original license type design</figcaption>
+</figure>
 
 
 
@@ -154,16 +154,16 @@ Outcomes:
 * "very straight forward in process and well explained regarding which license allows which type of fishing"
 
 
-![New number of rods screen](/images/portfolio/fishing-licence/rods-new.jpg)
+<figure>
+  <img src="/images/portfolio/fishing-licence/rods-new.jpg" alt="New number of rods screen">
+  <figcaption>New license type design</figcaption>
+</figure>
 
 
-New license type design
-
-
-![New licence type screen](/images/portfolio/fishing-licence/licence-new.jpg)
-
-
-New license type design
+<figure>
+  <img src="/images/portfolio/fishing-licence/licence-new.jpg" alt="New licence type screen">
+  <figcaption>New license type design</figcaption>
+</figure>
 
 
 
