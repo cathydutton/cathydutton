@@ -16,15 +16,17 @@ It makes sense to start with the areas within our control or where the design an
 
 In my current role working on the Education and Skills Funding Service, which funds 25,000 providers and delivers £84bn annually, we've been working on this transformation. Originally, our digital teams and systems mirrored internal processes and structures, this setup hindered our ability to tackle service-wide problems and to respond quickly to new policy or changing priorities.
 
-![Origional team structure](/images/posts/mission-driven-government/original-structure.png)
-
-Original structure: Product teams that replicate business processes, with an isolated design and research team
+<figure>
+  <img src="/images/posts/mission-driven-government/original-structure.png" alt="Origional team structure">
+  <figcaption>Original structure: Product teams that replicate business processes, with an isolated design and research team</figcaption>
+</figure>
 
 To address this, we re-integrated research and design skills into our delivery teams, making them true multidisciplinary teams. We added a service insight team to look across the whole service without being constrained by existing team boundaries or systems. And we created outcome-focused teams to tackle service wide problem spaces, such as improving funding communication and more efficiently onboarding new funding streams.
 
-![New team structure](/images/posts/mission-driven-government/new-structure.png)
-
-New structure: A service wide insight team, outcome focussed squads and a closer group of teams delivering the annual funding cycle
+<figure>
+  <img src="/images/posts/mission-driven-government/new-structure.png" alt="New team structure">
+  <figcaption>New structure: A service wide insight team, outcome focussed squads and a closer group of teams delivering the annual funding cycle</figcaption>
+</figure>
 
 This approach enables the work of user researchers to actively inform our decisions instead of validating existing ideas. It also allows designers to think more creatively about how we might solve problems instead of finding the best way to implement pre defined solutions.
 
@@ -46,23 +48,26 @@ The Funding Service encompasses all the processes, tasks, and interactions requi
 
 Influencing all parts of service delivery like this from within the Digital, Data, and Technology (DDT) bubble can be challenging. In my previous roles I struggled because I was part of a separate directorate with separate reporting lines, and differing ideas on purpose or mission. Digital was seen as a team to instruct rather than one to involve in decision-making.
 
-![Siloed teams aligned to profession based leadership](/images/posts/mission-driven-government/siloed-teams.png)
-
-Siloed teams aligned to profession based leadership
+<figure>
+  <img src="/images/posts/mission-driven-government/siloed-teams.png" alt="Siloed teams aligned to profession based leadership">
+  <figcaption>Siloed teams aligned to profession based leadership</figcaption>
+</figure>
 
 The best thing about the service I now work on is that this isn’t the case. We have an embedded model with the digital team working side by side with the operational delivery and policy implementation teams.
 
-![Multidisciplinary teams under a service owner](/images/posts/mission-driven-government/multidisciplinary-teams.png)
-
-Multidisciplinary teams under a service owner
+<figure>
+  <img src="/images/posts/mission-driven-government/multidisciplinary-teams.png" alt="Multidisciplinary teams under a service owner">
+  <figcaption>Multidisciplinary teams under a service owner</figcaption>
+</figure>
 
 This model addresses the issue of separate reporting lines by establishing a true service owner in the Director of Funding role. A role that oversees the entire service, including digital delivery. For the digital team, this gets us much closer to the decision making space, creates a whole team approach and allows us to be proactively involved in things like developing the service strategy.
 
 However, embedding digital functions alone isn't a guaranteed fix. There are still handover points from team to team with digital teams often the last step in the chain. This still leads to fragmented services and digital teams that are handed solutions to build instead of problems to solve. To increase our ability to deliver efficient and effective services we again need to utilise multidisciplinary teams this time including roles outside of the digital directorate to work horizontally across the whole service.
 
-![Handover points between teams vs multidisciplinary teams working on problems together](/images/posts/mission-driven-government/handover-points.png)
-
-Handover points between teams vs multidisciplinary teams working on problems together
+<figure>
+  <img src="/images/posts/mission-driven-government/handover-points.png" alt="Handover points between teams vs multidisciplinary teams working on problems together">
+  <figcaption>Handover points between teams vs multidisciplinary teams working on problems together</figcaption>
+</figure>
 
 By bringing research and design skills further upstream to work alongside operational delivery and policy implementation we can take a broader view of the problems we need to solve and make more informed decisions based on the needs of our users. Many of the barriers or challenges to working this way stem from differing interpretations or definitions of digital delivery. To some, digital still means IT systems, portals or websites so our first step towards changing ways of working was to define what we mean when we say digital and then repeat it as often as possible. The definition we use is:
 

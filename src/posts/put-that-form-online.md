@@ -70,9 +70,10 @@ There’s no shame in designing only parts of a service. It takes time to move f
 
 The diagram below from FutureGov details steps of design maturity in organisations also described as "level of ambition an organisation has for changing how it works and what it does".
 
-![FutureGov’s Digital Maturity stages diagram](https://cathydutton.co.uk/images/posts/put-that-form-online/FutureGov%E2%80%99s-Digital-Maturity-Assessment.png)
-
-[FutureGov’s Digital Maturity Assessment](https://blog.wearefuturegov.com/an-update-on-our-digital-maturity-assessment-cade2c1ce2a8)
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/put-that-form-online/FutureGov%E2%80%99s-Digital-Maturity-Assessment.png" alt="FutureGov’s Digital Maturity stages diagram">
+  <figcaption><a href="https://blog.wearefuturegov.com/an-update-on-our-digital-maturity-assessment-cade2c1ce2a8">FutureGov’s Digital Maturity Assessment</a></figcaption>
+</figure>
 
 We can’t treat every service the same way. Sometimes we can eliminate forms through good service design, sometimes we have to design better forms.
 
@@ -210,9 +211,10 @@ If that’s not the case we could end up with out of date HTML forms, or forms w
 
 This process to date remains untested, but as a theory suggests a form builder could save us a small amount of time during the front end build stage.
 
-![flow diagram fro designing a form](https://cathydutton.co.uk/images/posts/put-that-form-online/form-design-process-idea.png)
-
-Form design process sketch
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/put-that-form-online/form-design-process-idea.png" alt="flow diagram fro designing a form">
+  <figcaption>Form design process sketch</figcaption>
+</figure>
 
 To understand where the greatest efficiency and cost savings can be made we need to run through this process several times improving it as we learn.
 

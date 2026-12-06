@@ -52,9 +52,10 @@ So far we have:
 * **A Product** - which is a single interaction by a user with the organisation, usually one step in a larger user journey
 * **A Service** - A service has multiple touch-points or interactions and that’s where a service designer should be.
 
-![omponent, Product and Service diagram](https://cathydutton.co.uk/images/posts/designing-whole-services/product-types.jpg)
-
-Component, Product and Service diagram
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/designing-whole-services/product-types.jpg" alt="omponent, Product and Service diagram">
+  <figcaption>Component, Product and Service diagram</figcaption>
+</figure>
 
 We also have a collection of services together that makeup ‘a whole service’ or programme of work.
 
@@ -63,9 +64,10 @@ Whole Services like this transcend delivery or product teams and even organisati
 We've also got a collection of products that don't make up one whole service, like our permitting programme.
 A collection of products would still benefit from consistency in design and approach but that’s probably more interaction design then service design.
 
-![Whole service and collection of products diagram](https://cathydutton.co.uk/images/posts/designing-whole-services/programmes-of-work.jpg)
-
-Whole service and collection of products diagram
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/designing-whole-services/programmes-of-work.jpg" alt="Whole service and collection of products diagram">
+  <figcaption>Whole service and collection of products diagram</figcaption>
+</figure>
 
 ## What do service designers do?
 
@@ -130,9 +132,10 @@ A service designer on their own won't change anything. We need stakeholder buy-i
 
 ### Scoping projects
 
-![re Discovery diagram](https://cathydutton.co.uk/images/posts/designing-whole-services/pre-discovery.jpg)
-
-Pre Discovery diagram
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/designing-whole-services/pre-discovery.jpg" alt="re Discovery diagram">
+  <figcaption>Pre Discovery diagram</figcaption>
+</figure>
 
 Last year we got the perfect brief to get a service designer involved in some upfront work.
 
@@ -142,9 +145,10 @@ We want to find out how we can deal with outbreaks of disease in trees and plant
 
 They joined a pre-discovery team for 3 months, these projects traditionally have a Project Manager a BA, and an Architect.
 
-![Before Pre Discovery diagram](https://cathydutton.co.uk/images/posts/designing-whole-services/before-pre-discovery.jpg)
-
-Before Pre Discovery diagram
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/designing-whole-services/before-pre-discovery.jpg" alt="Before Pre Discovery diagram">
+  <figcaption>Before Pre Discovery diagram</figcaption>
+</figure>
 
 The first thing we learned was that there are a lot more steps before the before stage. People had been working on the project for months and already had ideas about the solution and the technology.
 
@@ -190,9 +194,10 @@ Hiring Service designers is probably the most difficult part of my job. At the m
 
 We rely on contractors to fill gaps whilst we try to grow the permanent team. This is something we might always need to do to help upskill existing team members.
 
-![Career progression diagram](https://cathydutton.co.uk/images/posts/designing-whole-services/career-progression.jpg)
-
-Career progression diagram
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/designing-whole-services/career-progression.jpg" alt="Career progression diagram">
+  <figcaption>Career progression diagram</figcaption>
+</figure>
 
 We want to create a structure where designers can move from interaction to service and are thinking of starting out with more generic design roles at junior level so people can experience both disciplines.
 

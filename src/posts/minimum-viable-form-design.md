@@ -60,9 +60,10 @@ The 3 products were:
 
 Each one of these products was then mapped out so we could start to understand which parts of the process would benefit most from automation. As well as which would be the most time-consuming and the most costly.
 
-![flow diagram fro designing a form](https://cathydutton.co.uk/images/posts/minimum-viable-design/form-design-process-idea.png)
-
-Form design process sketch
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/minimum-viable-design/form-design-process-idea.png" alt="flow diagram fro designing a form">
+  <figcaption>Form design process sketch</figcaption>
+</figure>
 
 This is where we can start to see exactly where our form builders can help, which for now is in the front-end development space.
 
@@ -70,9 +71,10 @@ I wrote about this process in more detail last year in [Put that form online!](h
 
 ## The design phase
 
-![flow diagram fro designing a form](https://cathydutton.co.uk/images/posts/minimum-viable-design/form-design-process-2.jpg)
-
-Form design process sketch
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/minimum-viable-design/form-design-process-2.jpg" alt="flow diagram fro designing a form">
+  <figcaption>Form design process sketch</figcaption>
+</figure>
 
 The part we didn't dig into in any real detail was the design phase. We know the forms need to be designed to work in a new medium. We need to work out how many design, iteration, and test cycles we need to feel confident that we have done this successfully and improved the form for its users.
 

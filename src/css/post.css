@@ -8,6 +8,10 @@
   margin-top: 4rem;
 }
 
+.p-name {
+  margin: 2rem 0;
+}
+
 .post__details {
   opacity: 0.6;
   font-size: 0.9rem;

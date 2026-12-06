@@ -91,13 +91,15 @@ These are much better user needs to start with than "I need to see everything".
 
 But a portal only meets these needs if what it shows is relevant to that user and points to something they can act on. Show the wrong things, or the right things with no clear next step, and you've just built a smaller, tidier version of the same overwhelm.
 
-![A generic task list. It surfaces items, but gives no sense of what’s relevant to this user or what they need to do next](/images/posts/the-portal-trap/upcoming-tasks.png)
+<figure>
+  <img src="/images/posts/the-portal-trap/upcoming-tasks.png" alt="A generic task list. It surfaces items, but gives no sense of what’s relevant to this user or what they need to do next">
+  <figcaption><em>A generic task list. It surfaces items, but gives no sense of what’s relevant to this user or what they need to do next</em></figcaption>
+</figure>
 
-*A generic task list. It surfaces items, but gives no sense of what’s relevant to this user or what they need to do next*
-
-![A prototype showing the live status of an application — relevant to the user, and clear on what happens next.](/images/posts/the-portal-trap/actionable-content.png)
-
-*A prototype showing the live status of an application — relevant to the user, and clear on what happens next.*
+<figure>
+  <img src="/images/posts/the-portal-trap/actionable-content.png" alt="A prototype showing the live status of an application — relevant to the user, and clear on what happens next.">
+  <figcaption><em>A prototype showing the live status of an application — relevant to the user, and clear on what happens next.</em></figcaption>
+</figure>
 
 ### Problem two: the plumbing problem
 
@@ -196,8 +198,9 @@ When portals are treated as containers they fail. You can't cover up the complex
 
 If portals are instead built as a coordinating or experience layer, deliberately designed to give an outside-in view of an organisation, they can bridge the gap until wider structural changes are made. They can also provide insight and evidence to help us structure around services in future.
 
-![Feedback loop from experience layer to organisational design](/images/posts/the-portal-trap/feedback-loop.png)
-
-*Feedback loop from experience layer to organisational design.*
+<figure>
+  <img src="/images/posts/the-portal-trap/feedback-loop.png" alt="Feedback loop from experience layer to organisational design">
+  <figcaption><em>Feedback loop from experience layer to organisational design.</em></figcaption>
+</figure>
 
 Used well, a portal or single front door can resolve problems for users in the short and longer term, while also enabling teams to remain in control of their respective services, balancing a holistic view of user needs with existing teams' detailed knowledge of users and policy outcomes.

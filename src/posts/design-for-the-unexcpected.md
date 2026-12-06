@@ -68,9 +68,10 @@ Then with Sass so I could take advantage of @includes to re-use repeated blocks 
 
 The second ingredient for responsive design is media queries. Without them, content would shrink to fit the available space regardless of whether that content remained readable (The exact opposite problem occurred with the introduction of a mobile-first approach).
 
-![Wireframes showing three boxes at a large size, and three very narrow boxes at a mobile size](https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image5.png)
-
-Components becoming too small at mobile breakpoints
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image5.png" alt="Wireframes showing three boxes at a large size, and three very narrow boxes at a mobile size">
+  <figcaption>Components becoming too small at mobile breakpoints</figcaption>
+</figure>
 
 Media queries prevented this by allowing us to add breakpoints where the design could adapt. Like most people, I started out with three breakpoints: one for desktop, one for tablets, and one for mobile. Over the years, I added more and more for phablets, wide screens, and so on.
 
@@ -96,9 +97,10 @@ Row markup was a staple of early responsive design, present in all the widely us
 </section>
 ```
 
-![Wireframe showing three rows of boxes](https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image10.png?resize=451%2C435&ssl=1)
-
-Components placed in the rows of a Sass grid
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image10.png?resize=451%2C435&ssl=1" alt="Wireframe showing three rows of boxes">
+  <figcaption>Components placed in the rows of a Sass grid</figcaption>
+</figure>
 
 Another problem arose as I moved from a design agency building websites for small- to medium-sized businesses, to larger in-house teams where I worked across a suite of related sites. In those roles I started to work much more with reusable components.
 
@@ -106,17 +108,19 @@ Our reliance on media queries resulted in components that were tied to common vi
 
 Then there’s the problem of space. Media queries allow components to adapt based on the viewport size, but what if I put a component into a sidebar, like in the figure below?
 
-![Wireframes showing different configurations of boxes at three different sizes](https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image8.png?resize=960%2C365&ssl=1)
-
-Components responding to the viewport width with media queries
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image8.png?resize=960%2C365&ssl=1" alt="Wireframes showing different configurations of boxes at three different sizes">
+  <figcaption>Components responding to the viewport width with media queries</figcaption>
+</figure>
 
 ### Container queries: our savior or a false dawn?
 
 Container queries have long been touted as an improvement upon media queries, but at the time of writing are unsupported in most browsers. There are JavaScript workarounds, but they can create dependency and compatibility issues. The basic theory underlying container queries is that elements should change based on the size of their parent container and not the viewport width, as seen in the following illustrations.
 
-![Wireframes showing different configurations of boxes at different sizes](https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image11.png?resize=951%2C435&ssl=1)
-
-Components responding to their parent container with container queries
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image11.png?resize=951%2C435&ssl=1" alt="Wireframes showing different configurations of boxes at different sizes">
+  <figcaption>Components responding to their parent container with container queries</figcaption>
+</figure>
 
 One of the biggest arguments in favor of container queries is that they help us create components or design patterns that are truly reusable because they can be picked up and placed anywhere in a layout. This is an important step in moving toward a form of component-based design that works at any size on any device.
 
@@ -130,13 +134,15 @@ A component library removed from context and real content is probably not the be
 
 As the diagrams below illustrate, we can use container queries to create designs for specific container widths, but what if I want to change the design based on the image size or ratio?
 
-![Wireframes showing different layouts at 600px and 400px](https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image4.png?resize=905%2C423&ssl=1)
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image4.png?resize=905%2C423&ssl=1" alt="Wireframes showing different layouts at 600px and 400px">
+  <figcaption>Cards responding to their parent container with container queries</figcaption>
+</figure>
 
-Cards responding to their parent container with container queries
-
-![Wireframes showing different configurations of content at the same size](https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image7.png?resize=960%2C371&ssl=1)
-
-Cards responding based on their own content
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image7.png?resize=960%2C371&ssl=1" alt="Wireframes showing different configurations of content at the same size">
+  <figcaption>Cards responding based on their own content</figcaption>
+</figure>
 
 In this example, the dimensions of the container are not what should dictate the design; rather, the image is.
 
@@ -171,23 +177,26 @@ The **repeat()** function paired with **auto-fit** or **auto-fill** allows us to
 
 The biggest benefit of all this is you don’t need to wrap elements in container rows. Without rows, content isn’t tied to page markup in quite the same way, allowing for removals or additions of content without additional development.
 
-![A wireframe showing seven boxes in a larger container](https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image13.png?resize=451%2C435&ssl=1)
-
-A traditional Grid layout without the usual row containers
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image13.png?resize=451%2C435&ssl=1" alt="A wireframe showing seven boxes in a larger container">
+  <figcaption>A traditional Grid layout without the usual row containers</figcaption>
+</figure>
 
 This is a big step forward when it comes to creating designs that allow for evolving content, but the real game changer for flexible designs is CSS Subgrid.
 
 Remember the days of crafting perfectly aligned interfaces, only for the customer to add an unbelievably long header almost as soon as they’re given CMS access, like the illustration below?
 
-![](https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image1.png?resize=932%2C233&ssl=1)
-
-*Cards unable to respond to a sibling’s content changes*
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image1.png?resize=932%2C233&ssl=1" alt="">
+  <figcaption><em>Cards unable to respond to a sibling’s content changes</em></figcaption>
+</figure>
 
 Subgrid allows elements to respond to adjustments in their own content and in the content of sibling elements, helping us create designs more resilient to change.
 
-![Wireframes showing several boxes with the contents aligned across boxes](https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image9.png?resize=932%2C490&ssl=1)
-
-Cards responding to content in sibling cards
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image9.png?resize=932%2C490&ssl=1" alt="Wireframes showing several boxes with the contents aligned across boxes">
+  <figcaption>Cards responding to content in sibling cards</figcaption>
+</figure>
 
 ```
 .wrapper {
@@ -218,9 +227,10 @@ Responsive layouts have flexible columns using percentages. Intrinsic layouts, o
 
 Intrinsic layouts can also utilize a mixture of fixed and flexible units, allowing the content to dictate the space it takes up.
 
-![A slide from a presentation showing two boxes with max content and one with auto](https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image12.png?resize=960%2C354&ssl=1)
-
-Slide from “Designing Intrinsic Layouts” by Jen Simmons
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/design-for-the-unexcpected/image12.png?resize=960%2C354&ssl=1" alt="A slide from a presentation showing two boxes with max content and one with auto">
+  <figcaption>Slide from “Designing Intrinsic Layouts” by Jen Simmons</figcaption>
+</figure>
 
 What makes intrinsic design stand out is that it not only creates designs that can withstand future devices but also helps scale design without losing flexibility. Components and patterns can be lifted and reused without the prerequisite of having the same breakpoints or the same amount of content as in the previous implementation.
 

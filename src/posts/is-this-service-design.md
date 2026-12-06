@@ -52,9 +52,10 @@ This doesn't help us to understand what users need from our service away from ex
 
 The second thing I wanted to understand was the whole service as it is now from start to finish. This includes things that happen before and after the parts that we can control.
 
-![Journey mapping](/images/posts/is-this-service-design/journey-mapping.png)
-
-Example journey map
+<figure>
+  <img src="/images/posts/is-this-service-design/journey-mapping.png" alt="Journey mapping">
+  <figcaption>Example journey map</figcaption>
+</figure>
 
 These maps helped us to spot patterns in behaviour, things that could be improved, areas of complexity and how different systems are, or are not connected. They are also useful to understand the flow of events or the relationships between events which should inform any service design work.
 
@@ -78,9 +79,10 @@ I ran sessions on user centred design, the service standards and accessibility t
 
 The next thing I did was create some process maps or low-fi blueprints to help teams understand how their services fit into a wider system. The maps helped to identify dead ends in proposed new service, offline journeys, and areas teams would need to consider designing new business processes.
 
-![Process map](/images/posts/is-this-service-design/process-map.png)
-
-Process map
+<figure>
+  <img src="/images/posts/is-this-service-design/process-map.png" alt="Process map">
+  <figcaption>Process map</figcaption>
+</figure>
 
 This was intentionally quite provocative to try to change the way people viewed the things we deliver.
 
@@ -150,9 +152,10 @@ To get a grip of it we need to look at the way work is designed and managed. The
 
 As much as we might want to position ourselves as a partner, the role of service design sits under digital and is almost always seen as a supplier. And as a supplier we react to requests for work. Because these requests come from multiple places it’s possible for us to get competing requests, duplications and contradictions.
 
-![Requests for work](/images/posts/is-this-service-design/requests-for-work.png)
-
-Requests for work
+<figure>
+  <img src="/images/posts/is-this-service-design/requests-for-work.png" alt="Requests for work">
+  <figcaption>Requests for work</figcaption>
+</figure>
 
 To really start to design whole services we need to be more proactive, we need to move from being a supplier providing a solution, to a partner working collaboratively to shape work around problems or outcomes.
 
@@ -162,9 +165,10 @@ Moving from “Here is something we want you to build” to “Work with us to u
 
 In the new process the first thing we did was add a triage step, to shape requests for work, aligning them to the wider strategy, defining the problem to solve and the desired outcomes and success measures.
 
-![Triage process](/images/posts/is-this-service-design/triage-process.png)
-
-Triage process
+<figure>
+  <img src="/images/posts/is-this-service-design/triage-process.png" alt="Triage process">
+  <figcaption>Triage process</figcaption>
+</figure>
 
 Triage questions:
 

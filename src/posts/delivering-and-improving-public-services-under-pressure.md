@@ -39,13 +39,15 @@ Through proof of concept work and a small private beta, they built a microservic
 
 The first data driven statements went live in April this year, with rollout across all funding streams planned. This will reduce the time to produce statements from weeks to hours, by removing the need to collect data from multiple spreadsheets and then build bespoke HTML versions. End users will receive consistent information in a single place.
 
-![Initial bespoke statement process ](/images/posts/delivering-and-improving-public-services-under-pressure/initial-process.png)
+<figure>
+  <img src="/images/posts/delivering-and-improving-public-services-under-pressure/initial-process.png" alt="Initial bespoke statement process ">
+  <figcaption>Initial bespoke statement process.</figcaption>
+</figure>
 
-Initial bespoke statement process.
-
-![Data driven statement process ](/images/posts/delivering-and-improving-public-services-under-pressure/data-driven-process.png)
-
-Data driven statement process.
+<figure>
+  <img src="/images/posts/delivering-and-improving-public-services-under-pressure/data-driven-process.png" alt="Data driven statement process ">
+  <figcaption>Data driven statement process.</figcaption>
+</figure>
 
 ### 2) Operational data layer
 
@@ -57,13 +59,15 @@ The operational data layer aims to address this at the root. Instead of each tea
 
 This shifts the model from a linear process to more of a hub and spoke approach, reducing duplication and unnecessary dependencies.
 
-![Linear data flow](/images/posts/delivering-and-improving-public-services-under-pressure/linear-systems.png)
+<figure>
+  <img src="/images/posts/delivering-and-improving-public-services-under-pressure/linear-systems.png" alt="Linear data flow">
+  <figcaption>Linear data flow.</figcaption>
+</figure>
 
-Linear data flow.
-
-![Hub and spoke data model](/images/posts/delivering-and-improving-public-services-under-pressure/hub-and-spoke-system-design.png)
-
-Hub and spoke data model.
+<figure>
+  <img src="/images/posts/delivering-and-improving-public-services-under-pressure/hub-and-spoke-system-design.png" alt="Hub and spoke data model">
+  <figcaption>Hub and spoke data model.</figcaption>
+</figure>
 
 This reduces reliance on individual knowledge and workarounds, and improves auditability and traceability. It also makes the platform easier to extend and adapt, whether onboarding new funding or responding to policy changes in existing funding lines. It will also reduce costs by removing duplicate cuts of data currently stored in multiple systems.
 
@@ -99,9 +103,10 @@ The North Star describes the future operating model, focusing on capabilities ra
 
 These principles define what “good” looks like across the service. They help us decide not just what is urgent, but what is worth doing in the longer term.
 
-![North Star](/images/posts/delivering-and-improving-public-services-under-pressure/north-star.png)
-
-North Star.
+<figure>
+  <img src="/images/posts/delivering-and-improving-public-services-under-pressure/north-star.png" alt="North Star">
+  <figcaption>North Star.</figcaption>
+</figure>
 
 To support this, we also introduced clearer governance structures and prioritisation. A transformation board now brings together policy implementation, operational delivery and digital delivery to collectively decide:
 
@@ -142,9 +147,10 @@ To work out how to get there we looked to answer the following four questions:
 
 Earlier work had grouped systems into domains, but teams still worked largely in isolation.
 
-![Current state: 73 people](/images/posts/delivering-and-improving-public-services-under-pressure/current-team-structure.png)
-
-Current state: 73 people.
+<figure>
+  <img src="/images/posts/delivering-and-improving-public-services-under-pressure/current-team-structure.png" alt="Current state: 73 people">
+  <figcaption>Current state: 73 people.</figcaption>
+</figure>
 
 We found three core reasons for this:
 
@@ -162,9 +168,10 @@ Differences in technology stacks, environments and deployment approaches limit o
 
 Together, these factors prevent us from working consistently and sharing capability and processes across systems. By tackling these areas, we expect to introduce significant efficiencies over the next 12 to 18 months.
 
-![Target: 45 people in 12 to 18 months](/images/posts/delivering-and-improving-public-services-under-pressure/target-team-structure.png)
-
-Target: 45 people in 12 to 18 months.
+<figure>
+  <img src="/images/posts/delivering-and-improving-public-services-under-pressure/target-team-structure.png" alt="Target: 45 people in 12 to 18 months">
+  <figcaption>Target: 45 people in 12 to 18 months.</figcaption>
+</figure>
 
 A key part of this is creating a consistent technical foundation. The Funding Service has grown organically across multiple tenancies, architectures and tooling approaches. While this supported early delivery and pace, it left us with reduced flexibility, and increased the cost of running the service.
 

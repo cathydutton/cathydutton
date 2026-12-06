@@ -80,6 +80,7 @@ a:hover {
 
 ol {
   list-style-position: inside;
+   margin: 1rem 0;
 }
 
 ol ol {
@@ -155,8 +156,8 @@ img {
 }
 
 blockquote {
-  margin-top: 1rem;
-  margin-bottom: 1rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
   padding-left: 1rem;
   border-left: 3px solid var(--accent);
   font-style: italic;
@@ -173,10 +174,9 @@ pre {
 
 code,
 kbd {
-  color: var(--accent);
+  color: #6202ac;
   font-feature-settings: normal;
   background: var(--color-30);
-  color: var(--accent);
   padding: 1px 6px;
   margin: 0 2px;
   font-size: 0.95rem;

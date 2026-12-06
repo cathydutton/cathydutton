@@ -44,9 +44,10 @@ My first attempt at this was back in year two hiring Service Designers to sit ac
 
 In reality I was sitting inside a DDaT bubble with no real knowledge of the wider ecosystem we were part of.
 
-![Organisation diagram](https://cathydutton.co.uk/images/posts/designing-whole-services-part-4-taking-action/org-diagram.jpg)
-
-Organisation diagram
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/designing-whole-services-part-4-taking-action/org-diagram.jpg" alt="Organisation diagram">
+  <figcaption>Organisation diagram</figcaption>
+</figure>
 
 To truly have oversight of the service a role would need to exist that cuts across multiple organisations or team structures, a service owner type role.
 
@@ -138,15 +139,17 @@ One thing that stood out from the response was the phrase “Don't be the cool k
 
 To move things on we put together a quick 1-pager to explain the work or problem space we would pick up and how we would operate. We opted for a small enabling team, a list of senior sponsors, and 2 pilot Discovery teams. The enabling team would be responsible for protecting the Discovery team's time, dealing with any ‘Why are you doing this’ questions so the teams could get on with doing the work.
 
-![team set up](https://cathydutton.co.uk/images/posts/designing-whole-services-part-4-taking-action/team-set-up.jpg)
-
-Team set up
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/designing-whole-services-part-4-taking-action/team-set-up.jpg" alt="team set up">
+  <figcaption>Team set up</figcaption>
+</figure>
 
 Our approach was to start small and scale as we built up maturity and trust.
 
-![scaled approach](https://cathydutton.co.uk/images/posts/designing-whole-services-part-4-taking-action/scaled-approach.jpg)
-
-Scaled approach
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/designing-whole-services-part-4-taking-action/scaled-approach.jpg" alt="scaled approach">
+  <figcaption>Scaled approach</figcaption>
+</figure>
 
 Revisiting the ‘don’t be the cool kids in the corner’ comment we needed to pick a significant piece of work, something that was key to delivering the new legislation, but also one that we could realistically impact before the delivery deadline. We were looking for a nice mix of tactical and strategic so we could show results where things really mattered.
 
@@ -164,9 +167,10 @@ For the enabling team the whole experience was quite a journey, and is by no mea
 
 The biggest change has been introducing multidisciplinary teams much earlier in the process shifting design and research away from testing a solution towards defining and solving problems.
 
-![design maturity](https://cathydutton.co.uk/images/posts/designing-whole-services-part-4-taking-action/design-maturity.jpg)
-
-Design maturity
+<figure>
+  <img src="https://cathydutton.co.uk/images/posts/designing-whole-services-part-4-taking-action/design-maturity.jpg" alt="design maturity">
+  <figcaption>Design maturity</figcaption>
+</figure>
 
 Doing this has helped us to make more informed and more cost effective decisions, in places opting to change internal or operational processes instead of building or buying a new digital service.
 

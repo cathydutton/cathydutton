@@ -8,7 +8,7 @@ pagination:
 permalink: /blog/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% endif %}
 ---
 
-<h1>All Posts</h1>
+<h1 class="post-list__page-heading">All Posts</h1>
 
 <div class="tags">
   {% include "tags-list.njk" %}

@@ -24,17 +24,19 @@ From a planning perspective it was also difficult to take a service view and the
 
 Finally, the team had a heavy reliance on suppliers, particularly in decision making roles. All these things combined made it difficult to design or deliver a complete service, including handover points and interactions or tasks that fell between systems.
 
-![Origional team structure](/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/existing-team-structure.png)
-
-Existing teams and workflow structured around products.
+<figure>
+  <img src="/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/existing-team-structure.png" alt="Origional team structure">
+  <figcaption>Existing teams and workflow structured around products.</figcaption>
+</figure>
 
 ## Structure around services
 
 These challenges highlighted the need for a more flexible team structure allowing us to adopt a service approach to problem-solving and prioritising work, and for more integration across the core delivery teams, reducing single points of knowledge and simplifying working relationships with the teams we support
 
-![Origional team structure](/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/new-team-structure.png)
-
-New team structure enabling us to focus on user needs across the service.
+<figure>
+  <img src="/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/new-team-structure.png" alt="Origional team structure">
+  <figcaption>New team structure enabling us to focus on user needs across the service.</figcaption>
+</figure>
 
 ### Service insight team
 
@@ -50,9 +52,10 @@ Finally we brought the service delivery teams closer together by pairing product
 
 As a side note over the 12-month period we also stopped 2 pieces of work to allow us to more clearly define the benefits and alignment to longer term goals.
 
-![Origional team structure](/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/product-team-setup.png)
-
-Product teams set up.
+<figure>
+  <img src="/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/product-team-setup.png" alt="Origional team structure">
+  <figcaption>Product teams set up.</figcaption>
+</figure>
 
 The new structure aims to remove single points of knowledge, reduce entry points for work and simplify how we interact with our stakeholders. It will also help us to more clearly define and cost business as usual delivery away from improvement work. Overall, our aim is to enhance collaboration and flexibility whilst increasing the efficiency of digital delivery.
 
@@ -71,9 +74,10 @@ This was the first step towards making sure all the work we do is aligned with t
 
 As well as handling requests for work from policy or operational colleagues we also need to integrate feedback loops at both product and service level. The insight team will support this by managing a recurring external provider survey and will also implement a similar survey for internal users. They will also carry out user research and analyse existing data from our error and near miss logs to help identify the next areas of focus for our outcome teams.
 
-![Origional team structure](/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/feedback-loops.png)
-
-Feedback loops and workflows into the service delivery teams and the outcome focused teams.
+<figure>
+  <img src="/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/feedback-loops.png" alt="Origional team structure">
+  <figcaption>Feedback loops and workflows into the service delivery teams and the outcome focused teams.</figcaption>
+</figure>
 
 Once the teams are settled into the new structures, we plan to review the PI planning process and explore ways to bring together the yearly funding milestones and tasks with our existing agile methods.
 
@@ -81,9 +85,10 @@ Once the teams are settled into the new structures, we plan to review the PI pla
 
 Our starting team was heavily weighted towards product owners with no UCD leadership and a reliance on managed services for key planning and decision-making roles. To address this, we needed to grow the team and diversify our in house skill sets.
 
-![Origional team structure](/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/civil-servant-roles.png)
-
-Existing Civil Servant team roles.
+<figure>
+  <img src="/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/civil-servant-roles.png" alt="Origional team structure">
+  <figcaption>Existing Civil Servant team roles.</figcaption>
+</figure>
 
 My Civil Service career to date has mostly been about growing design capability by hiring content, interaction and service designers as well as user researchers. This past year though things have been more difficult, the focus is very much on reducing headcount and spend. Despite this, to focus our delivery teams on outcomes, user needs, and continuous improvement we needed to have expertise in a range of professions. We also need to provide people with opportunities to learn and develop and to experience different types of delivery or different phases of projects.
 
@@ -91,9 +96,10 @@ Our new team structure helps with providing more opportunities, giving people th
 
 To start to grow our in-house capabilities we first designed our team of the future. Our aim is to have at least 1 senior and 1 more junior role in every profession to give us greater resilience, clear career progression routes and more assurance over the work of suppliers. In key decision and oversight roles like delivery and product management we will have more roles enabling us to take responsibility for delivery and to shape what we do and how we do it. For similar reasons we also decided to make the insight team civil servants only, giving us much more autonomy over our long-term direction.
 
-![Origional team structure](/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/future-cival-servant-roles.png)
-
-Future Civil Servant roles.
+<figure>
+  <img src="/images/posts/breaking-down-silos-enhancing-digital-delivery-for-the-funding-service/future-cival-servant-roles.png" alt="Origional team structure">
+  <figcaption>Future Civil Servant roles.</figcaption>
+</figure>
 
 Over the last 12-months we have increased the coverage of UCD roles by hiring a lead and senior service designer and a senior user researcher. We have also added 2 new delivery managers with more roles planned for 2025.
 
