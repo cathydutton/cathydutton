@@ -2,6 +2,7 @@
 title: "Tropic skincare"
 description: "Tropic skincare site design and banner advert concepts -"
 date: 2011-12-31
+dateRange: "2011"
 cover: "/images/portfolio/tropic-skincare.jpg"
 featured: false
 ---

@@ -2,6 +2,7 @@
 title: "Creare"
 description: "Website design and development examples from Creare -"
 date: 2013-12-31
+dateRange: "2011 - 2013"
 cover: "/images/portfolio/creare-cover.jpg"
 featured: false
 ---

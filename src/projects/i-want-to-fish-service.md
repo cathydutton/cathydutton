@@ -2,6 +2,7 @@
 title: "I want to fish service"
 description: "I want to fish service design work -"
 date: 2018-12-31
+dateRange: "2017 - 2018"
 cover: "/images/portfolio/defra-cover.jpg"
 featured: false
 ---

@@ -2,6 +2,7 @@
 title: "Barclays API store"
 description: "Barclays API store -"
 date: 2017-12-31
+dateRange: "2017"
 cover: "/images/portfolio/barclays.jpg"
 featured: false
 ---

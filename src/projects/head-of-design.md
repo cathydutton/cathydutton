@@ -2,6 +2,7 @@
 title: "Head of Design"
 description: "Head of Service and Interaction Design at the Department for the Environment, Food and rural Affairs (Defra) -"
 date: 2022-12-31
+dateRange: "2019 - 2022"
 cover: "/images/portfolio/design-team-cover.jpg"
 featured: true
 ---

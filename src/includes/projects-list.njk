@@ -8,10 +8,8 @@
               {{ post.data.title }}
           </h2>
           <p class="card__date">
-            <span class="visually-hidden">Project date</span>
-            <time datetime="{{ post.date | htmlDateString }}">
-              {{ post.date | readableDate }}
-            </time>
+            <span class="visually-hidden">Project dates</span>
+            <span>{{ post.data.dateRange }}</span>
           </p>
            <p class="card__link"><a href="{{ post.url }}">View Project</a></p>
         </div>

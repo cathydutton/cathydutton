@@ -2,6 +2,7 @@
 title: "EE"
 description: "EE accessories site re-design -"
 date: 2013-12-31
+dateRange: "2013"
 cover: "/images/portfolio/ee.jpg"
 featured: false
 ---

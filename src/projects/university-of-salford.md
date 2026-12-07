@@ -2,6 +2,7 @@
 title: "University of Salford"
 description: "Degree work from the University of Salford -"
 date: 2007-12-31
+dateRange: "2004 - 2007"
 cover: "/images/portfolio/uni-cover.jpg"
 featured: false
 ---

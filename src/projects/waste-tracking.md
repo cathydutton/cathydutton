@@ -2,6 +2,7 @@
 title: "Waste tracking"
 description: "Waste tracking discovery work -"
 date: 2019-12-31
+dateRange: "2019"
 cover: "/images/portfolio/waste-cover.jpg"
 featured: false
 ---

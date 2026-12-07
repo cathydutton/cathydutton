@@ -2,6 +2,7 @@
 title: "AO.com"
 description: "AO.com AV product launch -"
 date: 2014-12-31
+dateRange: "2014"
 cover: "/images/portfolio/ao-cover.jpg"
 featured: false
 ---

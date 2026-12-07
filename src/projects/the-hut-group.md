@@ -2,6 +2,7 @@
 title: "The Hut Group"
 description: "The Hut Group front end development work -"
 date: 2017-12-31
+dateRange: "2015 - 2017"
 cover: "/images/portfolio/the-hut-group-cover.jpg"
 featured: false
 ---

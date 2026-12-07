@@ -2,6 +2,7 @@
 title: "Get the label"
 description: "Graphic and we design work for GetTheLabel.com -"
 date: 2010-12-31
+dateRange: "2008 - 2010"
 cover: "/images/portfolio/gtl-cover.jpg"
 featured: false
 ---
