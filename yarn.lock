@@ -4462,7 +4462,7 @@ shallow-clone@^3.0.0:
   dependencies:
     kind-of "^6.0.2"
 
-sharp@^0.35.5, sharp@^0.35.6:
+sharp@^0.35.5:
   version "0.35.6"
   resolved "https://registry.npmjs.org/sharp/-/sharp-0.35.6.tgz"
   integrity sha512-6MTx2/BiKtKIqmYG49Rovjaw9pSk/CM8w4Dy6gMCPFKw+ZpK/icwIJQnEGlkIzCR+HS4arUBzxNM6sE9CgNyeA==

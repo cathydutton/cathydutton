@@ -69,19 +69,10 @@
       <meta name="description" content="{{ desc | escape }}"/>
     {% endif %}
 
-    {% if socialImage %}
-      {% set socialImageUrl = socialImage | url | absoluteUrl(site.url) %}
-      <meta property="og:image" content="{{ socialImageUrl }}"/>
-      <meta property="og:image:alt" content="Social preview for {{ title | escape }}"/>
-      <meta name="twitter:image" content="{{ socialImageUrl }}"/>
-    {% elif page.url | isPostPage %}
-      {% postSocialImageMetadata title, page.url, site.url %}
-    {% else %}
-      {% set socialImageUrl = site.defaultSocialImage | url | absoluteUrl(site.url) %}
-      <meta property="og:image" content="{{ socialImageUrl }}"/>
-      <meta property="og:image:alt" content="Social preview for {{ title | escape }}"/>
-      <meta name="twitter:image" content="{{ socialImageUrl }}"/>
-    {% endif %}
+    {% set socialImageUrl = site.defaultSocialImage | url | absoluteUrl(site.url) %}
+    <meta property="og:image" content="{{ socialImageUrl }}"/>
+    <meta property="og:image:alt" content="Social preview for {{ title | escape }}"/>
+    <meta name="twitter:image" content="{{ socialImageUrl }}"/>
 
     {# Add mermaid -- start #}
       <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
