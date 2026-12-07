@@ -74,10 +74,10 @@
 
 .post__share-link {
   display: inline-block;
-  border: 1px solid var(--colour-pink-light);
+  border: 1px solid var(--colour-brown);
   background: var(--colour-pink);
   padding: 0.7rem 0.75rem;
-  color: var(--color);
+  color: var(--colour-brown);
   font: inherit;
   text-decoration: none;
   cursor: pointer;
@@ -86,9 +86,9 @@
 .post__share-link:hover,
 .post__share-link:focus-visible {
   background: var(--colour-pink-light);
-  text-decoration: underline;
-  color: #666;
-   border: 1px solid var(--colour-pink);
+  text-decoration: none;
+  color: var(--colour-brown);
+  border: 1px solid var(--colour-brown);
 }
 
 .post__share-status {

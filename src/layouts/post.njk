@@ -62,6 +62,7 @@ layout: base.njk
       {%- if nextPost %}
 
         <a href="{{ nextPost.url | url }}">
+          <span>←</span>
           <span>{{ nextPost.data.title }}</span>
         </a>
 
@@ -72,6 +73,7 @@ layout: base.njk
 
         <a href="{{ previousPost.url | url }}">
           <span>{{ previousPost.data.title }}</span>
+          <span>→</span>
         </a>
 
       {% endif %}

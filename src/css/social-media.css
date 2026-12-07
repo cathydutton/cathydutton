@@ -27,17 +27,17 @@
   margin: 0 7px;
   transition: all .3s ease-in-out;
   border-radius: 100%;
-  color: var(--colour-pink);
-  fill: var(--colour-pink);
-  background: var(--colour-grey-light);
-  border: 1px solid var(--colour-pink-light);
+  color: var(--colour-brown);
+  fill: var(--colour-brown);
+  background: var(--colour-pink);
+  border: 1px solid var(--colour-brown);
  
 }
 
 .social-media__anchor:hover svg,
 .social-media__anchor:focus svg {
-  color: #666;
-  fill: #666;
+  color: var(--colour-brown);
+  fill: var(--colour-brown);
   border: 1px solid var(--colour-pink);
   background: var(--colour-pink-light);
   transform: scale(1.1);
