@@ -11,9 +11,13 @@ I'm Cathy, a Senior Civil Servant working in design, delivery and transformation
 <!-- main-content -->
 I have over 15 years experience delivering large-scale and complex projects with organisations including the Department for Education, Defra, the Environment Agency, EE, Sainsburys and Barclays.
 
-In my current role as Deputy Director for Service Design & Delivery at the Department for Education. I lead the transformation of the education and skills funding service that disburses over £85bn annually to 25,000 education and training providers, ensuring the right money gets to the right place at the right time.
+I'm currently Deputy Director for Service Design & Delivery at the Department for Education, where I lead the design, delivery and transformation of some of the department's largest digital services.
 
-I’m an active member of the public and private sector design, digital, and delivery communities, regularly promoting government standards by speaking at events, on panels, and on podcasts. I’ve also written best practice articles for well known publications including A List Apart and CSS tricks.
+My portfolio includes the Funding Service, which distributes over £90 billion annually to around 25,000 education and training providers, alongside work to simplify how DfE designs and manages grants and improve how schools and trusts interact with the department.
+
+A big part of my role is bringing together policy, digital and operational teams to improve existing services and shape how we deliver things in the future. I'm particularly interested in making services simpler, more joined up and easier to use, while reducing cost and complexity behind the scenes.
+
+I'm an active member of the public and private sector design, digital and delivery communities, regularly sharing experiences of designing and delivering services through events, panels and podcasts. I've also written articles for publications including A List Apart, CSS-Tricks and SitePoint.
 
 
 ## Around the Web
