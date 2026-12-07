@@ -2,21 +2,18 @@
     {% for post in collections.projects | reverse %}
       <article class="card-wrapper js-content-group" data-url="{{ post.url }}" data-title="{{post.data.title}}">
           <div class="card">
+          <img src="{{ post.data.cover or post.data.image }}" alt="Cover image for {{ post.data.title }}">
           <h2 class="card__title">
-            <a href="{{ post.url }}">
-              <span class="visually-hidden">Project title</span>
+            <span class="visually-hidden">Project title</span>
               {{ post.data.title }}
-            </a>
           </h2>
-          <div>
-            <img src="{{ post.data.cover or post.data.image }}" alt="Cover image for {{ post.data.title }}">
-          </div>
           <p class="card__date">
             <span class="visually-hidden">Project date</span>
             <time datetime="{{ post.date | htmlDateString }}">
               {{ post.date | readableDate }}
             </time>
           </p>
+           <p class="card__link"><a href="{{ post.url }}">View Project</a></p>
         </div>
       </article>
     {%- endfor -%}

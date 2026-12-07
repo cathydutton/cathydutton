@@ -75,6 +75,7 @@
 .post__share-link {
   display: inline-block;
   border: 1px solid var(--colour-brown);
+  border-radius: 0.5rem;
   background: var(--colour-pink);
   padding: 0.7rem 0.75rem;
   color: var(--colour-brown);
