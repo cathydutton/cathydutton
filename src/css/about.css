@@ -9,12 +9,14 @@
 .about__image {
   border: 5px solid var(--colour-pink);
   border-radius: 50%;
-  width: clamp(8rem, 35vw, 16rem);
-  height: clamp(8rem, 35vw, 16rem);
+  width: 18rem;
+  height: 18rem;
   margin: 0 0 1.5rem 0;
   object-fit: cover;
   object-position: center;
   float: right;
+  shape-outside: circle(50%);
+  shape-margin: 1rem;
 }
 
 @media (max-width: 47.99em) {
