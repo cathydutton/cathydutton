@@ -1,13 +1,16 @@
 const { DateTime } = require('luxon');
+const { createHash } = require('crypto');
 const readingTime = require('eleventy-plugin-reading-time');
 const pluginRss = require('@11ty/eleventy-plugin-rss');
 const syntaxHighlight = require('@11ty/eleventy-plugin-syntaxhighlight');
+const sharp = require('sharp');
 const fs = require('fs');
 const path = require('path');
 
 const webmentionCache = new Map();
 const blueskyThreadCache = new Map();
 const twitterReplyCache = new Map();
+let socialPortraitBuffer;
 
 function escapeHtml(value) {
   return String(value || '')
@@ -31,6 +34,103 @@ function formatWebmentionDate(value) {
     hour: '2-digit',
     minute: '2-digit',
   }).format(date);
+}
+
+function wrapSocialTitle(title, maxLineLength = 26) {
+  const words = String(title || '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean)
+    .flatMap((word) => {
+      const characters = Array.from(word);
+      const chunks = [];
+      for (let index = 0; index < characters.length; index += maxLineLength) {
+        chunks.push(characters.slice(index, index + maxLineLength).join(''));
+      }
+      return chunks;
+    });
+  const lines = [];
+  let line = '';
+
+  for (const word of words) {
+    if (line && line.length + word.length + 1 > maxLineLength) {
+      lines.push(line);
+      line = word;
+    } else {
+      line = line ? `${line} ${word}` : word;
+    }
+  }
+
+  if (line) lines.push(line);
+  return lines.length ? lines : ['Cathy Dutton'];
+}
+
+async function createPostSocialImage(title, pageUrl) {
+  const route = String(pageUrl || '');
+  if (!route.startsWith('/posts/')) {
+    throw new Error(`Cannot create a post social image for ${route}`);
+  }
+
+  const slug = route
+    .split('/')
+    .filter(Boolean)
+    .pop()
+    .toLowerCase()
+    .replace(/[^a-z0-9-]+/g, '-')
+    .replace(/^-|-$/g, '') || 'post';
+  const fingerprint = createHash('sha1').update(route).digest('hex').slice(0, 8);
+  const filename = `${slug}-${fingerprint}.jpg`;
+  const outputPath = path.join(__dirname, 'public', 'images', 'social-cards', filename);
+  const outputUrl = `/images/social-cards/${filename}`;
+  const titleLines = wrapSocialTitle(title);
+  const fontSize = Math.max(34, 50 - (titleLines.length - 1) * 4);
+  const lineHeight = Math.round(fontSize * 1.2);
+  const firstBaseline = Math.round(314 - ((titleLines.length - 1) * lineHeight) / 2);
+  const titleMarkup = titleLines
+    .map((line, index) => (
+      `<tspan x="80" y="${firstBaseline + (index * lineHeight)}">${escapeHtml(line)}</tspan>`
+    ))
+    .join('');
+  const accentY = firstBaseline + ((titleLines.length - 1) * lineHeight) + 34;
+
+  if (!socialPortraitBuffer) {
+    socialPortraitBuffer = sharp(path.join(__dirname, 'src', 'images', 'me-greyscale.jpeg'))
+      .resize(460, 460, { fit: 'cover', position: 'centre' })
+      .png()
+      .toBuffer();
+  }
+  const portrait = await socialPortraitBuffer;
+  const svg = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+    <defs>
+      <clipPath id="portrait-clip"><circle cx="930" cy="315" r="218"/></clipPath>
+    </defs>
+    <rect width="1200" height="630" fill="#1f1f1f"/>
+    <circle cx="1160" cy="45" r="190" fill="#292929"/>
+    <circle cx="930" cy="315" r="234" fill="#ff859d"/>
+    <image href="data:image/png;base64,${portrait.toString('base64')}" x="712" y="97" width="436" height="436" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait-clip)"/>
+    <circle cx="91" cy="140" r="10" fill="#ff859d"/>
+    <text x="118" y="149" fill="#ff859d" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="3">CATHY DUTTON</text>
+    <text fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="${fontSize}" font-weight="700">${titleMarkup}</text>
+    <rect x="80" y="${accentY}" width="110" height="6" rx="3" fill="#ff859d"/>
+    <text x="80" y="490" fill="#d6d6d6" font-family="Arial, Helvetica, sans-serif" font-size="23">Service design · digital delivery · transformation</text>
+    <text x="80" y="565" fill="#d6d6d6" font-family="Arial, Helvetica, sans-serif" font-size="22">cathydutton.co.uk</text>
+  </svg>`);
+
+  await fs.promises.mkdir(path.dirname(outputPath), { recursive: true });
+  await sharp(svg).jpeg({ quality: 86 }).toFile(outputPath);
+  return outputUrl;
+}
+
+async function createPostSocialImageMetadata(title, pageUrl, siteUrl) {
+  const imagePath = await createPostSocialImage(title, pageUrl);
+  const imageUrl = new URL(imagePath, siteUrl).href;
+  const imageAlt = escapeHtml(`Social preview for ${title}`);
+
+  return [
+    `<meta property="og:image" content="${imageUrl}"/>`,
+    `<meta property="og:image:alt" content="${imageAlt}"/>`,
+    `<meta name="twitter:image" content="${imageUrl}"/>`,
+  ].join('\n');
 }
 
 function decodeHtmlEntities(value) {
@@ -411,6 +511,9 @@ module.exports = function (eleventyConfig) {
     const replyParents = new Map([...blueskyParents, ...twitterParents]);
     return renderWebmentions(mentions, replyParents);
   });
+
+  eleventyConfig.addNunjucksAsyncShortcode('postSocialImageMetadata', createPostSocialImageMetadata);
+  eleventyConfig.addFilter('isPostPage', (url) => String(url || '').startsWith('/posts/'));
 
   // setup mermaid markdown highlighter
   const highlighter = eleventyConfig.markdownHighlighter;
