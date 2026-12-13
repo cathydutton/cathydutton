@@ -96,8 +96,7 @@ a:hover {
 }
 
 ol {
-  list-style-position: inside;
-   margin: 1rem 0;
+  margin: 1rem 0;
 }
 
 ol ol {
@@ -106,7 +105,11 @@ ol ol {
 
 ul {
   margin: 1rem 0;
-  list-style-position: inside;
+}
+
+li {
+  list-style-position: outside;
+  margin-bottom: 0.7rem;
 }
 
 b,
