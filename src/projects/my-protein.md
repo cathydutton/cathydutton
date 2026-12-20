@@ -30,11 +30,17 @@ Main responsibilities:
 Breadcrumb links were added below the website header to aid users navigation around the site, and complex product categories. Tracking code was added to the links to help determine there usage and value.
 
 
-![MyProtein homepage](/images/portfolio/my-protein/home.jpg)
+<figure>
+  <img src="/images/portfolio/my-protein/home.jpg" alt="MyProtein homepage">
+  <figcaption>MyProtein homepage</figcaption>
+</figure>
 
 
 
-![MyProtein breadcrunb](/images/portfolio/my-protein/breadcrumb.jpg)
+<figure>
+  <img src="/images/portfolio/my-protein/breadcrumb.jpg" alt="MyProtein breadcrunb">
+  <figcaption>MyProtein breadcrunb</figcaption>
+</figure>
 
 
 
@@ -44,4 +50,7 @@ Breadcrumb links were added below the website header to aid users navigation aro
 The voucher page of the website was linked to on various marketing channels, I was heavily involved in a re-design of the page in order to increase conversion.
 
 
-![MyProtein voucher page](/images/portfolio/my-protein/voucher-page.jpg)
+<figure>
+  <img src="/images/portfolio/my-protein/voucher-page.jpg" alt="MyProtein voucher page">
+  <figcaption>MyProtein voucher page</figcaption>
+</figure>

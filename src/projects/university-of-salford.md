@@ -26,20 +26,35 @@ I completed a degree in product design and development at the University of Salf
 During my time at unaversity I was shortlisted for a [Pewter live](http://www.pewterers.org.uk/pewter_live/pewterlive.html) design award with an adaptable [candle holder concept](http://www.pewterers.org.uk/pewter_live/Pewter_Live_2007_catalogue.pdf).
 
 
-![Sketch work](/images/portfolio/uni/sketching.jpg)
+<figure>
+  <img src="/images/portfolio/uni/sketching.jpg" alt="Sketch work">
+  <figcaption>Sketch work</figcaption>
+</figure>
 
 
 
-![Model making](/images/portfolio/uni/models.jpg)
+<figure>
+  <img src="/images/portfolio/uni/models.jpg" alt="Model making">
+  <figcaption>Model making</figcaption>
+</figure>
 
 
 
-![Technical drawing](/images/portfolio/uni/autocad.jpg)
+<figure>
+  <img src="/images/portfolio/uni/autocad.jpg" alt="Technical drawing">
+  <figcaption>Technical drawing</figcaption>
+</figure>
 
 
 
-![User research](/images/portfolio/uni/user-research.jpg)
+<figure>
+  <img src="/images/portfolio/uni/user-research.jpg" alt="User research">
+  <figcaption>User research</figcaption>
+</figure>
 
 
 
-![Computer modeling](/images/portfolio/uni/computer-modeling.jpg)
+<figure>
+  <img src="/images/portfolio/uni/computer-modeling.jpg" alt="Computer modeling">
+  <figcaption>Computer modeling</figcaption>
+</figure>

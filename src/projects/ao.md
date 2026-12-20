@@ -38,11 +38,17 @@ Main responsibilities:
 As part of the launch for the new TV range I developed a series of best buy pages to promote new products across a range of categories including TV, Blu-ray and DVD players and home cinema. These pages were designed to showcase the top 5 products in each category with information on price, customer reviews and product specifications.
 
 
-![Top 5 TV page product section for AO.com](/images/portfolio/ao/ao-top-5-one.jpg)
+<figure>
+  <img src="/images/portfolio/ao/ao-top-5-one.jpg" alt="Top 5 TV page product section for AO.com">
+  <figcaption>Top 5 TV page product section for AO.com</figcaption>
+</figure>
 
 
 
-![Top 5 TV page banner section for AO.com](/images/portfolio/ao/ao-top-5-two.jpg)
+<figure>
+  <img src="/images/portfolio/ao/ao-top-5-two.jpg" alt="Top 5 TV page banner section for AO.com">
+  <figcaption>Top 5 TV page banner section for AO.com</figcaption>
+</figure>
 
 
 
@@ -52,8 +58,14 @@ As part of the launch for the new TV range I developed a series of best buy page
 Alongside the new product offerings AO also launched new partnerships with leading AV brands. This resulted in the creation of brand specific category pages being rolled out across the site. I was tasked with developing a responsive and semantic solution from graphic desktop designs.
 
 
-![Panasonic brand page for AO.com](/images/portfolio/ao/ao-cat-one.jpg)
+<figure>
+  <img src="/images/portfolio/ao/ao-cat-one.jpg" alt="Panasonic brand page for AO.com">
+  <figcaption>Panasonic brand page for AO.com</figcaption>
+</figure>
 
 
 
-![Sony brand page for AO.com](/images/portfolio/ao/ao-cat-two.jpg)
+<figure>
+  <img src="/images/portfolio/ao/ao-cat-two.jpg" alt="Sony brand page for AO.com">
+  <figcaption>Sony brand page for AO.com</figcaption>
+</figure>

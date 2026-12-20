@@ -31,7 +31,7 @@ I was responsible for:
 The first thing I wanted to do was understand who was using the services, what they were trying to achieve and how. The second was to understand the whole service as it was from start to finish, including the things that happen before and after the parts we can control.
 
 <figure>
-  <img src="https://cathydutton.co.uk/images/posts/is-this-service-design/journey-mapping.png" alt="Example journey map">
+  <img src="/images/posts/is-this-service-design/journey-mapping.png" alt="Example journey map">
   <figcaption>Example journey map</figcaption>
 </figure>
 
@@ -41,7 +41,7 @@ The maps helped us to spot areas of complexity and duplication, places where we 
 I also created process maps, or low-fi blueprints, to help teams understand how their services fit into a wider system. They identified dead ends, offline journeys, and areas where teams would need to design new business processes. This was intentionally quite provocative, to try to change the way people viewed the things we deliver.
 
 <figure>
-  <img src="https://cathydutton.co.uk/images/posts/is-this-service-design/process-map.png" alt="Process map">
+  <img src="/images/posts/is-this-service-design/process-map.png" alt="Process map">
   <figcaption>Process map</figcaption>
 </figure>
 
@@ -52,14 +52,14 @@ Alongside this we built a design and research community, grew the UCD team, and 
 The role of service design sits under digital and is almost always seen as a supplier. Because requests for work came from multiple places, we could get competing requests, duplications and contradictions.
 
 <figure>
-  <img class="portfolio-image--small" src="https://cathydutton.co.uk/images/posts/is-this-service-design/requests-for-work.png" alt="Requests for work">
+  <img class="portfolio-image--small" src="/images/posts/is-this-service-design/requests-for-work.png" alt="Requests for work">
   <figcaption>Requests for work</figcaption>
 </figure>
 
 We added a triage step to shape requests, aligning them to the wider strategy and defining the problem to solve, the desired outcomes and the success measures. Work was then split into three lanes: Discovery, continuous improvement and exploration.
 
 <figure>
-  <img src="https://cathydutton.co.uk/images/posts/is-this-service-design/triage-process.png" alt="Triage process">
+  <img src="/images/posts/is-this-service-design/triage-process.png" alt="Triage process">
   <figcaption>Triage process</figcaption>
 </figure>
 
@@ -69,7 +69,7 @@ We added a triage step to shape requests, aligning them to the wider strategy an
 The biggest change was introducing multidisciplinary teams much earlier, shifting design and research away from testing a solution towards defining and solving problems. In places we opted to change internal or operational processes instead of building or buying a new digital service.
 
 <figure>
-  <img src="https://cathydutton.co.uk/images/posts/designing-whole-services-part-4-taking-action/design-maturity.jpg" alt="Design maturity">
+  <img src="/images/posts/designing-whole-services-part-4-taking-action/design-maturity.jpg" alt="Design maturity">
   <figcaption>Design maturity</figcaption>
 </figure>
 

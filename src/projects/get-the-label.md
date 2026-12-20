@@ -32,12 +32,21 @@ Main responsibilities:
 Closely working alongside buyers and merchandisers I put together the weekly marketing emails and home page re-designs. The success of each campaign was measured to improve conversion and gain a greater understanding of the site's customer base.
 
 
-![Email marketing footwear](/images/portfolio/get-the-label/gtl-one.jpg)
+<figure>
+  <img src="/images/portfolio/get-the-label/gtl-one.jpg" alt="Email marketing footwear">
+  <figcaption>Email marketing footwear</figcaption>
+</figure>
 
 
 
-![Email marketing winter](/images/portfolio/get-the-label/gtl-two.jpg)
+<figure>
+  <img src="/images/portfolio/get-the-label/gtl-two.jpg" alt="Email marketing winter">
+  <figcaption>Email marketing winter</figcaption>
+</figure>
 
 
 
-![Email marketing Adidas](/images/portfolio/get-the-label/gtl-three.jpg)
+<figure>
+  <img src="/images/portfolio/get-the-label/gtl-three.jpg" alt="Email marketing Adidas">
+  <figcaption>Email marketing Adidas</figcaption>
+</figure>

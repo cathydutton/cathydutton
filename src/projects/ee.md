@@ -29,16 +29,28 @@ Main responsibilities:
 ### Design concepts
 
 
-![EE home page](/images/portfolio/ee/home.jpg)
+<figure>
+  <img src="/images/portfolio/ee/home.jpg" alt="EE home page">
+  <figcaption>EE home page</figcaption>
+</figure>
 
 
 
-![EE landing page](/images/portfolio/ee/landing.jpg)
+<figure>
+  <img src="/images/portfolio/ee/landing.jpg" alt="EE landing page">
+  <figcaption>EE landing page</figcaption>
+</figure>
 
 
 
-![EE category page](/images/portfolio/ee/category.jpg)
+<figure>
+  <img src="/images/portfolio/ee/category.jpg" alt="EE category page">
+  <figcaption>EE category page</figcaption>
+</figure>
 
 
 
-![EE product page](/images/portfolio/ee/product.jpg)
+<figure>
+  <img src="/images/portfolio/ee/product.jpg" alt="EE product page">
+  <figcaption>EE product page</figcaption>
+</figure>

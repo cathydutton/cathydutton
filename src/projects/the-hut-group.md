@@ -36,19 +36,31 @@ Main responsibilities:
 Using lean UX methodologies and techniques and working as part of a multidisciplinary team I was able to deliver site builds to agreed deadlines and time scales.
 
 
-![Zavvi](/images/portfolio/hut/zavvi.jpg)
+<figure>
+  <img src="/images/portfolio/hut/zavvi.jpg" alt="Zavvi">
+  <figcaption>Zavvi</figcaption>
+</figure>
 
 
 
-![Elizabelth Arden](/images/portfolio/hut/elizabelth-arden.jpg)
+<figure>
+  <img src="/images/portfolio/hut/elizabelth-arden.jpg" alt="Elizabelth Arden">
+  <figcaption>Elizabelth Arden</figcaption>
+</figure>
 
 
 
-![Mio](/images/portfolio/hut/mio.jpg)
+<figure>
+  <img src="/images/portfolio/hut/mio.jpg" alt="Mio">
+  <figcaption>Mio</figcaption>
+</figure>
 
 
 
-![Look Fantastic](/images/portfolio/hut/look-fantastic.jpg)
+<figure>
+  <img src="/images/portfolio/hut/look-fantastic.jpg" alt="Look Fantastic">
+  <figcaption>Look Fantastic</figcaption>
+</figure>
 
 
 
@@ -58,16 +70,28 @@ Using lean UX methodologies and techniques and working as part of a multidiscipl
 During my time at The Hut Group I worked on several new features for the ecommerce platform, focusing on adding value and increasing sales across a range of industries.
 
 
-![My protein reviews](/images/portfolio/hut/reviews.jpg)
+<figure>
+  <img src="/images/portfolio/hut/reviews.jpg" alt="My protein reviews">
+  <figcaption>My protein reviews</figcaption>
+</figure>
 
 
 
-![Exante diet - bundle pages](/images/portfolio/hut/bundle-pages.jpg)
+<figure>
+  <img src="/images/portfolio/hut/bundle-pages.jpg" alt="Exante diet - bundle pages">
+  <figcaption>Exante diet - bundle pages</figcaption>
+</figure>
 
 
 
-![Beauty expert voucher pages](/images/portfolio/hut/voucher-pages.jpg)
+<figure>
+  <img src="/images/portfolio/hut/voucher-pages.jpg" alt="Beauty expert voucher pages">
+  <figcaption>Beauty expert voucher pages</figcaption>
+</figure>
 
 
 
-![Look fantastic - Subscriptions](/images/portfolio/hut/subscriptions.jpg)
+<figure>
+  <img src="/images/portfolio/hut/subscriptions.jpg" alt="Look fantastic - Subscriptions">
+  <figcaption>Look fantastic - Subscriptions</figcaption>
+</figure>

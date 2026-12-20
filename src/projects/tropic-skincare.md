@@ -35,11 +35,17 @@ Main responsibilities:
 Design concepts for the entry page to the e commerce site, featuring top selling products, the latest news and testimonials.
 
 
-![Tropic skincare home page concept](/images/portfolio/tropic/tropic-one.jpg)
+<figure>
+  <img src="/images/portfolio/tropic/tropic-one.jpg" alt="Tropic skincare home page concept">
+  <figcaption>Tropic skincare home page concept</figcaption>
+</figure>
 
 
 
-![Tropic skincare alternative home page concept](/images/portfolio/tropic/tropic-two.jpg)
+<figure>
+  <img src="/images/portfolio/tropic/tropic-two.jpg" alt="Tropic skincare alternative home page concept">
+  <figcaption>Tropic skincare alternative home page concept</figcaption>
+</figure>
 
 
 
@@ -49,12 +55,21 @@ Design concepts for the entry page to the e commerce site, featuring top selling
 Design concepts for promotional banners to display on the website and send in email campaigns.
 
 
-![Tropic skincare banne concept one](/images/portfolio/tropic/tropic-banner-one.jpg)
+<figure>
+  <img src="/images/portfolio/tropic/tropic-banner-one.jpg" alt="Tropic skincare banne concept one">
+  <figcaption>Tropic skincare banne concept one</figcaption>
+</figure>
 
 
 
-![Tropic skincare banne concept two](/images/portfolio/tropic/tropic-banner-two.jpg)
+<figure>
+  <img src="/images/portfolio/tropic/tropic-banner-two.jpg" alt="Tropic skincare banne concept two">
+  <figcaption>Tropic skincare banne concept two</figcaption>
+</figure>
 
 
 
-![Tropic skincare banne concept three](/images/portfolio/tropic/tropic-banner-three.jpg)
+<figure>
+  <img src="/images/portfolio/tropic/tropic-banner-three.jpg" alt="Tropic skincare banne concept three">
+  <figcaption>Tropic skincare banne concept three</figcaption>
+</figure>

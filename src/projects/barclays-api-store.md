@@ -29,8 +29,14 @@ Main responsibilities:
 * Researching methodologies and technologies for the API portals front end stack
 
 
-![Barclays API store logo concepts](/images/portfolio/barclays/logo-concepts.jpg)
+<figure>
+  <img src="/images/portfolio/barclays/logo-concepts.jpg" alt="Barclays API store logo concepts">
+  <figcaption>Barclays API store logo concepts</figcaption>
+</figure>
 
 
 
-![Barclays API store hackathon tshirt](/images/portfolio/barclays/hackathon-tshirt.jpg)
+<figure>
+  <img src="/images/portfolio/barclays/hackathon-tshirt.jpg" alt="Barclays API store hackathon tshirt">
+  <figcaption>Barclays API store hackathon tshirt</figcaption>
+</figure>

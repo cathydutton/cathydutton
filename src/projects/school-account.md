@@ -41,3 +41,26 @@ In this role I am responsible for:
 - Developed the next phase of the School Account proposition around schools' wider needs, with Funding and Finance identified as the next outcome area and user research showing demand for School Workforce Census, statutory collections, funding and grants, and attendance processes
 - Built stronger cyber resilience into School Account, with code managed through GitHub, automated dependency patching and vulnerability scanning, alongside formal threat modelling, secure-by-design practices and a 90-day secrets rotation approach
 - Cut monthly hosting costs by 90%, from £4,000 to £400, through containerisation and workflow optimisation, including running UAT and staging environments only when needed rather than 24/7
+
+
+## Resetting the programme
+
+One of my first priorities was to address the fundamental problems with the original **DfE Connect** Beta. Usage and repeat engagement were low, the service was not meeting the wider user need, manual onboarding and content processes made it difficult to scale, and there were security and technical concerns. I secured agreement from DfE Directors General and the Permanent Secretary to close the original Beta rather than continue investing in an approach that was not working. We returned to Discovery and Alpha to test the service proposition, delivery model and technology properly.
+
+This was not a decision to abandon the ambition. It was a decision to stop building another disconnected portal and focus investment on something that could genuinely reduce the burden on schools and DfE.
+
+## Discovery and Alpha: designing around the whole journey
+
+We brought together user research, service mapping, technical analysis and cross-departmental design. Alpha engaged **more than 450 stakeholders and participants**, explored the **School Census**, **Energy for Schools** and **Breakfast Clubs** journeys, and tested the proposition of one connected experience across existing services. The work demonstrated a clear user need, a feasible technical approach and the potential for a scalable model, leading to the recommendation to progress into a new private Beta.
+
+![School Account connected service model](./images/connected-service-model.png)
+*How shared identity, service integration and common patterns can support a connected experience, Alpha assessment (June 2026).*
+
+
+### Scaling through reuse and DfE Sign-in
+
+A major strategic shift has been to build on **DfE Sign-in**, where schools already go, rather than expect them to visit another portal. The strategy identifies around **100,000 unique monthly users** and **1.9 million monthly visits** to its existing My Services page. Common identity, school and trust context, permissions and integration patterns can make guidance and actions more relevant, while allowing individual service teams to retain ownership of their content and processes. The aim is reusable capabilities for status, notifications, guidance and opportunities that can be adopted across DfE, reducing duplicated investment.
+
+## Private Beta: starting with Census
+
+We chose School Census as a practical first use case because every school has to complete it and it provides a clear way to test whether visibility, guidance and timely prompts improve the experience. The Beta introduced personalised school and trust views, progress and status information, and notifications around the return. An early controlled evaluation involved **137 schools**, with **68** using School Account and **69** following the existing journey. It gave directional evidence to inform further testing, rather than a claim that benefits had already been achieved at scale.

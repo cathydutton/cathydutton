@@ -36,16 +36,28 @@ Main responsibilities:
 As part of my role I was also responsible for designing and developing a white label store Magento theme. The theme was used for sales pitches and to research new features and techniques.
 
 
-![Brightstart magento theme home page](/images/portfolio/brightstar/home.jpg)
+<figure>
+  <img src="/images/portfolio/brightstar/home.jpg" alt="Brightstart magento theme home page">
+  <figcaption>Brightstart magento theme home page</figcaption>
+</figure>
 
 
 
-![Brightstart magento theme landing page](/images/portfolio/brightstar/landing.jpg)
+<figure>
+  <img src="/images/portfolio/brightstar/landing.jpg" alt="Brightstart magento theme landing page">
+  <figcaption>Brightstart magento theme landing page</figcaption>
+</figure>
 
 
 
-![Brightstart magento theme category page](/images/portfolio/brightstar/category.jpg)
+<figure>
+  <img src="/images/portfolio/brightstar/category.jpg" alt="Brightstart magento theme category page">
+  <figcaption>Brightstart magento theme category page</figcaption>
+</figure>
 
 
 
-![Brightstart magento theme product page](/images/portfolio/brightstar/product.jpg)
+<figure>
+  <img src="/images/portfolio/brightstar/product.jpg" alt="Brightstart magento theme product page">
+  <figcaption>Brightstart magento theme product page</figcaption>
+</figure>

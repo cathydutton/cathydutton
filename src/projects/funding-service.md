@@ -42,13 +42,18 @@ Delivering the annual funding cycle is our primary mission. We continue to manag
 We moved from expensive, product-by-product teams to a leaner, standardised model built around shared capabilities, automation and reusable technology.
 
 <figure>
-  <img src="https://cathydutton.co.uk/images/posts/delivering-and-improving-public-services-under-pressure/current-team-structure.png" alt="Existing teams and workflow structured around products">
+  <img src="/images/posts/delivering-and-improving-public-services-under-pressure/current-team-structure.png" alt="Existing teams and workflow structured around products">
   <figcaption>Existing teams and workflow structured around products</figcaption>
 </figure>
 
 <figure>
-  <img src="https://cathydutton.co.uk/images/posts/delivering-and-improving-public-services-under-pressure/target-team-structure.png" alt="New team structure enabling us to focus on user needs across the service">
+  <img src="/images/posts/delivering-and-improving-public-services-under-pressure/target-team-structure.png" alt="New team structure enabling us to focus on user needs across the service">
   <figcaption>New team structure enabling us to focus on user needs across the service</figcaption>
+</figure>
+
+<figure>
+  <img src="/images/portfolio/funding-service/run-state-vision-final.png" alt="Run-state vision for 2027–28">
+  <figcaption>Run-state vision for 2027–28</figcaption>
 </figure>
 
 - Reduced the run-state team from 73 people to 45 in 2025-26 and 26 in 2026-27, delivering a £1.6m reduction in 2026-27 and putting annual run costs on course to fall from around £10.4m in 2023-24 towards £4.1m in 2027-28
@@ -64,18 +69,35 @@ I built a stronger, more sustainable in-house team, growing permanent Civil Serv
 
 I led the team through the closure of ESFA, multiple team mergers, two changes to the digital operating model and wider government change. People Survey engagement improved year on year, from 54% in 2023 to 66% in 2024 and 72% in 2025, with 88% proud to work here and 83% recommending it.
 
-## Transformation
+## Transformation: the North Star
 
-I established the North Star for the future service, moving from separate grants, systems and bespoke processes towards reusable capabilities and trusted data. I then built the case for and secured the funding to modernise the Funding Service.
+The North Star describes a simpler end-to-end service: common funding options, consolidated data collection, one trusted source of operational data, more reusable calculations and contracts, data-driven communications, a consistent route to payment, fewer avoidable enquiries and less offline rework. This is a whole-service change across policy, operations and digital delivery, not just a technology replacement.
 
-### Operational Data Layer
+<figure>
+  <img src="/images/portfolio/funding-service/north-star.png" alt="Funding Service North Star diagram">
+  <figcaption>Funding Service North Star diagram</figcaption>
+</figure>
 
 
+### Communicating Funding
 
-### Communicating funding
+Funding information has historically been assembled in different formats and locations, often with bespoke annual statements and manual steps. The Communicating Funding project is creating clearer, more consistent, data-driven communications so providers can understand their allocations, payments and funding position. The team has already delivered data-driven communications for Adult Skills Funding, demonstrating a repeatable approach. The next step is to extend the pattern across funding streams, with provider communications increasingly consuming trusted data from the Operational Data Layer while retaining working CFS/MYESF routes during transition. The benefit is clearer information for providers and less manual production, duplication and avoidable contact for operational teams.
+
+### Operational Data Layer (ODL)
+
+The ODL tackles the fragmented data and offline work that sit between funding systems. Today, separate systems and spreadsheets can hold different versions of the truth, with repeated checking, approvals, reconciliation and manual transfers. ODL is intended to become the authoritative, validated and auditable source of operational funding data, with controlled changes and reusable processes supporting calculations, statements, contracts, adjustments and payments. It is distinct from Databricks, which supports analysis and forecasting rather than live operational updates.
+
+The project has undertaken user research, service mapping, interface design and technical proof-of-concept work. Its delivery approach is deliberately incremental: prove the ingestion, preparation and calculation pattern, validate outputs against the existing Calculate Funding Service (CFS), extend to more funding streams, run both approaches in parallel and switch only when the evidence supports it. The November 2026 roadmap envisages a pattern ready to validate by March 2027, followed by scaling and parallel running in 2027–28. Legacy retirement is conditional on proven controls, reconciliation and end-to-end readiness, not a fixed deadline.
+
+<figure>
+  <img src="/images/portfolio/funding-service/odl-proof-of-concept.png" alt="ODL proof-of-concept in the funding journey">
+  <figcaption>ODL proof-of-concept in the funding journey</figcaption>
+</figure>
 
 
-*
+## Running the live service while changing it
+
+The central challenge is delivering funding accurately and on time while replacing the processes that make it expensive and difficult to change. We are keeping live systems operational, validating new capabilities alongside them and using evidence before transferring critical funding activities. The longer-term goal is a service that can support more grants, respond to policy changes faster and give providers greater certainty without proportionately increasing cost or risk.
 
 
 

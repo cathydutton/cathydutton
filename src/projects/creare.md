@@ -37,11 +37,17 @@ Main responsibilities:
 Bespoke, salable online transactional websites.
 
 
-![Elmers hardware store design concept](/images/portfolio/creare/e-commerce-one.jpg)
+<figure>
+  <img src="/images/portfolio/creare/e-commerce-one.jpg" alt="Elmers hardware store design concept">
+  <figcaption>Elmers hardware store design concept</figcaption>
+</figure>
 
 
 
-![HJ socks design concept](/images/portfolio/creare/e-commerce-two.jpg)
+<figure>
+  <img src="/images/portfolio/creare/e-commerce-two.jpg" alt="HJ socks design concept">
+  <figcaption>HJ socks design concept</figcaption>
+</figure>
 
 
 
@@ -51,11 +57,17 @@ Bespoke, salable online transactional websites.
 Versatile and extendable websites allowing customers to manage content with minimal fuss.
 
 
-![CSS playground design concept](/images/portfolio/creare/content-managed-one.jpg)
+<figure>
+  <img src="/images/portfolio/creare/content-managed-one.jpg" alt="CSS playground design concept">
+  <figcaption>CSS playground design concept</figcaption>
+</figure>
 
 
 
-![Recruitment company design concept](/images/portfolio/creare/content-managed-two.jpg)
+<figure>
+  <img src="/images/portfolio/creare/content-managed-two.jpg" alt="Recruitment company design concept">
+  <figcaption>Recruitment company design concept</figcaption>
+</figure>
 
 
 
@@ -65,8 +77,14 @@ Versatile and extendable websites allowing customers to manage content with mini
 Tailored designs to suit any company and industry, created with search engines in mind.
 
 
-![Sushi restaurante design concept](/images/portfolio/creare/static-one.jpg)
+<figure>
+  <img src="/images/portfolio/creare/static-one.jpg" alt="Sushi restaurante design concept">
+  <figcaption>Sushi restaurante design concept</figcaption>
+</figure>
 
 
 
-![Recruitment company design concept](/images/portfolio/creare/static-two.jpg)
+<figure>
+  <img src="/images/portfolio/creare/static-two.jpg" alt="Recruitment company design concept">
+  <figcaption>Recruitment company design concept</figcaption>
+</figure>

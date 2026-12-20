@@ -35,8 +35,14 @@ In keeping with the company ethos I was part of the team tasked with delivering 
 See the Pen [jQuery Counter Circle Animation](https://codepen.io/cathydutton/pen/FDipu/) by Cathy Dutton ([@cathydutton](https://codepen.io/cathydutton)) on [CodePen](https://codepen.io).
 
 
-![Nintendo bundle landing page](/images/portfolio/nintendo/bundle-home.jpg)
+<figure>
+  <img src="/images/portfolio/nintendo/bundle-home.jpg" alt="Nintendo bundle landing page">
+  <figcaption>Nintendo bundle landing page</figcaption>
+</figure>
 
 
 
-![Nintendo build your own bundle page](/images/portfolio/nintendo/bundle-product.jpg)
+<figure>
+  <img src="/images/portfolio/nintendo/bundle-product.jpg" alt="Nintendo build your own bundle page">
+  <figcaption>Nintendo build your own bundle page</figcaption>
+</figure>

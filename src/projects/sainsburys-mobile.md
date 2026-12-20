@@ -30,8 +30,14 @@ Main responsibilities:
 * Working as part of an agile delivery team to support content changes in line with Sainsbury's offers and marketing campaigns
 
 
-![Phone shop by Sainsbury's home page](/images/portfolio/sainsburys/home.jpg)
+<figure>
+  <img src="/images/portfolio/sainsburys/home.jpg" alt="Phone shop by Sainsbury's home page">
+  <figcaption>Phone shop by Sainsbury's home page</figcaption>
+</figure>
 
 
 
-![Phone shop by Sainsbury's category page](/images/portfolio/sainsburys/category.jpg)
+<figure>
+  <img src="/images/portfolio/sainsburys/category.jpg" alt="Phone shop by Sainsbury's category page">
+  <figcaption>Phone shop by Sainsbury's category page</figcaption>
+</figure>
