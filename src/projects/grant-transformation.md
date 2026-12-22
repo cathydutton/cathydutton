@@ -21,6 +21,20 @@ The scale of the current service gives an indication of why this matters:
 - **£31m** reported administrative costs
 - **More than 200 examples of waste** identified during Discovery, largely manual work
 
+Business problem, change being delivered and expected outcomes
+The Department for Education currently manages over 200 general grant schemes, worth approximately £7.5 billion annually. Grant delivery is fragmented, expensive and heavily reliant on manual processes, with around £31 million spent on administration. Different grants have different processes, systems and assurance requirements, creating duplication, inefficiency and unnecessary burdens for both DfE staff and grant recipients.
+The Grant Transformation Programme will fundamentally change how general grants are designed, managed and delivered across DfE. This includes:
+
+- Standardising grant processes and reducing unnecessary variation.
+- Simplifying grant policy, reducing the number and complexity of grants.
+- Centralising grant administration to improve efficiency, consistency and oversight.
+- Introducing a shared digital grant management platform to automate processes, reduce manual effort and improve the experience for internal and external users.
+- Implementing proportionate, risk-based assurance to strengthen controls while reducing unnecessary administration.
+The expected outcome is a simpler, more consistent and cost-effective approach to grant delivery that improves the experience for schools, trusts and other recipients.
+The programme aims to reduce the cost of grant administration by 20% from 2028/29, delivering a minimum of £2.5 million annual savings, alongside indicative productivity benefits of £20 million annually for the school sector.
+Ultimately, the programme will deliver better value for money, stronger financial oversight and a more sustainable approach to managing grants.
+
+
 ## My role
 
 In April 2026, I took on a third portfolio, working with policy, operational delivery and risk management teams to improve how the department manages and delivers its portfolio of general grants.
